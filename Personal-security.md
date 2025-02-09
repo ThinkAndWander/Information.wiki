@@ -110,7 +110,7 @@ Telling members only what they need in order to function keeps operations secure
     - do not substitute obfuscation in place of security
     - do not encrypt already-encrypted data. It creates exploitable artifacts that can reveal the key
 
-**Secure Online Computer**  
+**For a secure online computer**  
 - used for low security
 - not allowed to store, transfer, or view high security data
 - not allowed to connect to any networks or interface with devices involving high security data
@@ -134,11 +134,11 @@ Telling members only what they need in order to function keeps operations secure
   - firewall access off so only the Tor browser has network access
 - all computers that store or handle data follow "online data handling" strategy
 
-**Online Data Handling**  
+**Online data handling**  
 - only create or access data when needed, and remove when provably unnecessary
 - encrypt data using oldest PGP-based algorithm with no known concerns (it's more vetted)
 
-**Multiple Online Computers**  
+**Closed-circuit network**  
 - all are in the same closed-circuit LAN connection in secured environment
 - any connection requires manual session initiation and acceptance on both sides
 - consider different computers for long term vs. short term storage vs. transfer
