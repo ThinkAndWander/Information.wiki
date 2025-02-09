@@ -10,6 +10,7 @@ Police:
 - If stopped, ask "Am I free to go?" and leave quietly and immediately if so
 - If detained, say "I am exercising my right to remain silent"
 - When questioned or at the station, say "I am exercising my right to an attorney"
+- Check your state laws, some states disallow "stop and show ID"
 - Peaceful protestors are sometimes held one night in jail but are released, assuming protocol is followed
 - If inside and they ask to come in, ask for a warrant. Know who issues warrants in your city/county so you can vet it
 
