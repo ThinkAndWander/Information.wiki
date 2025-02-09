@@ -34,7 +34,7 @@ Protect yourself regardless of the regime, up to at least non-gun weapons. If yo
 
 For your house, make hammers and knives available on short notice if needed. You can weaponize chemicals which is a domestic warfare topic beyond this guide, but there are resources out there. Read about possible improvised weapons, like frozen vegetable bags.
 
-## Digital security
+## Basic digital hygiene
 **Operating system**  
 Use a physical computer that has not been used, freshly wiped and reformatted, with a non-vendor version of a feature-stripped distribution of Linux installed as the only operating system. I recommend [Tails OS](https://tails.net/). Keep wireless connectivity offline until the computer is secure, and all information needed has been installed through a trusted USB or other device you control. All unnecessary apps should be removed to reduce tracing attacks and network activity should not be occurring passively. At this point, you may either:
 - use this computer for secure internet access
@@ -50,3 +50,90 @@ Get a small, reliable VPN (virtual private network) service with no servers loca
 [VPN guide](https://proprivacy.com/vpn/guides/who-owns-your-vpn)
 
 Avoid visiting websites that like to aggressively scrape your data. It's probably a good idea to consider U.S. gov websites a similar risk, now. Avoid creating a "digital footprint", i.e. avoid logging in to places, or visiting different sites in one browser session. All of this can be used to track you.
+
+## Group security
+Individuals rarely possess the resources to fight a regime on their own without being a well-known target. Groups are your friend, but it requires serious consideration.
+
+Vetting recipients:
+- follow need-to-know principles
+- ideally, they should be known for some time and background-checked
+- evaluate the conditions of how you met to ensure no ulterior motives
+- identify their interest and ideal involvement
+
+**Need to know basis**  
+All group members should identify themselves only by an alias in communications. If that alias may be compromised, strategize to start using a new one, and avoid activity that draws association to the old.
+
+Telling members only what they need in order to function keeps operations secure. Change meeting locations, aliases, and passwords when there is any threat of identification. Multi-segment passwords where each person knows only part of it are best because it's resilient to interrogation and gives you time to rotate the password.
+
+## Digital security (in depth)
+**For a secure offline computer**  
+- used for high security data
+- all computers involved must have not been used before in any capacity
+- surge-protected power, emergency power source is recommended
+- trust in both hardware function and distributor's policies:
+  - search distributor and your nation's history for related tampering / surveillance
+  - peripherals are rotated only as needed and are also vetted
+- physically remove any network/wi-fi card and disconnect USB ports
+- use a stripped, trustable, non-vendor version of command-line-only Linux
+- all computers that store or handle data follow "offline data handling" strategy
+- if multiple offline computers:
+  - all are in the same closed-circuit LAN connection in secured environment
+  - any connection requires manual session initiation and acceptance on both sides
+  - consider different computers for long term vs. short term storage vs. transfer
+  - use only RAM for transfer-only computers so they cannot store data by accident
+
+**Offline data handling**  
+- only create or access data when needed, and remove when provably unnecessary
+- encrypt data using oldest PGP-based algorithm with no known concerns (it's more vetted)
+- PGP private key is known only to a controlled hardware key where it is stored
+- the secret can be spread across multiple keys to require all of them to decrypt, in which:
+    - maintainer awareness of other maintainers can compromise need-to-know
+    - maintainers and their keys do not cohabit, did not previously know each other, and have no conflicts of interest
+    - a potentially compromised maintainer results in key rotation and a replacement maintainer
+    - no part of the split key should be enough to guess or brute-force the rest of the key
+    - this is best for long-term storage
+- rotate the secret on semi-random intervals
+- develop contingency protocols for data breach and corruption (backup restore, key rotation, data destruction, etc.)
+- keep an unpowered backup and rotate storage and computer hardware bi-yearly
+- anywhere a password is used:
+    - no multi-factor authentication across devices with less security
+- when destroying data:
+    - if it's less than all data, overwrite all sectors with 0
+    - if it's all data, overwrite with 0s and then physically destroy it
+    - dispose of the destroyed pieces into different locations
+- when rotating keys:
+    - reformat all known data to use the latest keys only
+    - do NOT allow data encrypted with old keys to leak
+    - do NOT keep or inform what the old keys were
+- pitfalls:
+    - do not rely on tamper protection. Data redundancy avoids loss much better
+    - do not substitute obfuscation in place of security
+    - do not encrypt already-encrypted data. It creates exploitable artifacts that can reveal the key
+
+**Secure Online Computer**  
+- used for low security
+- not allowed to store, transfer, or view high security data
+- not allowed to connect to any networks or interface with devices involving high security data
+- make undiscoverable to any smart devices, e.g. printers
+- disable bluetooth and remove at the hardware level when possible
+- all computers involved must have not been used before in any capacity
+- trust in both hardware function and distributor's policies:
+  - search distributor and your nation's history for tampering or surveillance
+  - peripherals are rotated only as needed, vetting is recommended
+  - router is vetted and has no middleware from companies such as McAfee
+- enter IP addresses directly if possible, otherwise:
+  - set your local router DNS to 1.1.1.1 (Cloudflare) or 8.8.8.8 (Google)
+- if data is stored, disconnect USB ports. Consider a hardware-toggled network card
+- use a stripped, trustable, non-vendor version of Linux with the Tor browser:
+  - do not modify any Tor browser settings, it helps remain anonymous
+  - use a vetted VPN service with servers located outside of the nation and interested parties
+    - this prevents resolving the IP address at the exit node
+  - for data storage or handling: only visit necessary and controlled sites
+  - for data lookup: carefully review which sites to visit
+  - onionize all searches
+  - firewall access off so only the Tor browser has network access
+- all computers that store or handle data follow "online data handling" strategy
+
+**Online Data Handling**  
+- only create or access data when needed, and remove when provably unnecessary
+- encrypt data using oldest PGP-based algorithm with no known concerns (it's more vetted)
