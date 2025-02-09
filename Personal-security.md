@@ -137,3 +137,9 @@ Telling members only what they need in order to function keeps operations secure
 **Online Data Handling**  
 - only create or access data when needed, and remove when provably unnecessary
 - encrypt data using oldest PGP-based algorithm with no known concerns (it's more vetted)
+
+**Multiple Online Computers**  
+- all are in the same closed-circuit LAN connection in secured environment
+- any connection requires manual session initiation and acceptance on both sides
+- consider different computers for long term vs. short term storage vs. transfer
+- use only RAM for transfer-only computers so they cannot store data by accident
