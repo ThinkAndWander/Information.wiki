@@ -11,11 +11,11 @@ Stop using Twitter immediately. Stop using any network owned or coordinating wit
 **Use Bluesky!** It jumped 28 million users (15x what it had) in just months. It's the de facto resistance network.
 
 Accounts to follow for news on [Bluesky](https://bsky.app/):
-- 50501movement.bsky.social
-- generalstrikeus.bsky.social
 - altnps.bsky.social
 - timthysnyder.bsky.social
 - aclu.org
+- 50501movement.bsky.social
+- generalstrikeus.bsky.social
 
 Other media to use or follow:
 - substack
@@ -39,7 +39,7 @@ Civil resistance can help our cause:
 - Secure yourself and friends from economic failure
 - Stockpile important resources and join mutual aid groups
 
-Vigilantism may come from federal unions or from a skilled individual like Luigi, though I wouldn't count on it. Infighting between Trump and Elon seems unlikely. Voting fraud is not just likely but proven, so I wouldn't count on Congress pulling through and I wouldn't count on the 3 republican seats to be filled by anyone helpful. Courts are almost fully ignored.
+Vigilantism may come from federal unions or from a skilled individual like Luigi, though I wouldn't count on it. Infighting between Trump and Elon seems unlikely. Voting fraud is not just likely but proven, so I wouldn't count on Congress pulling through and I wouldn't count on the 3 upcoming Republican seats (as of feb 2025) to be filled by anyone helpful. Courts are almost fully ignored.
 
 Do not just protest peacefully, but build a local social network. Consider:
 - going in on a land co-op
@@ -56,3 +56,5 @@ Do not just protest peacefully, but build a local social network. Consider:
 | Loyalist agency heads   | Gavin Ian Kliger        |
 | J.D. Vance              | Ethan Shaotran          |
 | Donald Trump            |                         |
+
+There are major unions and organizations that are themselves bureaucratic and capitalist, but can serve as a useful vehicle to connect with similar people. For activism the best thing to do is highly localized networking. You just have to have the right friends, and don't reach out too far as it makes you known. Resistance will be quiet, and will continue after the regime takes hold.
