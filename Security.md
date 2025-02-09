@@ -51,7 +51,7 @@ Get a small, reliable VPN (virtual private network) service with no servers loca
 
 Avoid visiting websites that like to aggressively scrape your data. It's probably a good idea to consider U.S. gov websites a similar risk, now. Avoid creating a "digital footprint", i.e. avoid logging in to places, or visiting different sites in one browser session. All of this can be used to track you.
 
-When preparing software, it helps to make sure the listed file signatures match the file signature of the downloaded file before you run it. On Windows, this might look like `certutil -hashfile "C:\folder\subfolder\item.pdf" SHA512`
+When preparing software, it helps to make sure the listed file signatures match the file signature of the downloaded file before you run it. On Windows, you would open Command Prompt and enter something like `certutil -hashfile "C:\folder\subfolder\item.pdf" SHA512`, with the path of your file and the strategy (this one is SHA-512) associated to the online listing for the file signature. This helps you avoid viruses.
 
 ## Organized group security
 Individuals rarely possess the resources to fight a regime on their own without being a well-known target. Groups are your friend, but it requires serious consideration.
