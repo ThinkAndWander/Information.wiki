@@ -51,7 +51,7 @@ Get a small, reliable VPN (virtual private network) service with no servers loca
 
 Avoid visiting websites that like to aggressively scrape your data. It's probably a good idea to consider U.S. gov websites a similar risk, now. Avoid creating a "digital footprint", i.e. avoid logging in to places, or visiting different sites in one browser session. All of this can be used to track you.
 
-## Group security
+## Organized group security
 Individuals rarely possess the resources to fight a regime on their own without being a well-known target. Groups are your friend, but it requires serious consideration.
 
 Vetting recipients:
@@ -60,8 +60,13 @@ Vetting recipients:
 - evaluate the conditions of how you met to ensure no ulterior motives
 - identify their interest and ideal involvement
 
+Communications:
+- for digital communication, follow security guidance on this page
+- create channels to separate levels of knowledge and members use different aliases on each level
+- indicate when you arrive and leave from a non-secured location i.e. public
+
 **Need to know basis**  
-All group members should identify themselves only by an alias in communications. If that alias may be compromised, strategize to start using a new one, and avoid activity that draws association to the old.
+All group members should identify themselves only by an alias in communications, and a single individual should have a different alias for each channel of information they talk. If that alias may be compromised, strategize to start using a new one, and avoid activity that draws association to the old.
 
 Telling members only what they need in order to function keeps operations secure. Change meeting locations, aliases, and passwords when there is any threat of identification. Multi-segment passwords where each person knows only part of it are best because it's resilient to interrogation and gives you time to rotate the password.
 
@@ -143,3 +148,6 @@ Telling members only what they need in order to function keeps operations secure
 - any connection requires manual session initiation and acceptance on both sides
 - consider different computers for long term vs. short term storage vs. transfer
 - use only RAM for transfer-only computers so they cannot store data by accident
+
+## Radio security
+I don't know enough to describe how to safely use ham radio. I'm sure it's useful for listening to private lines, though, and is worth looking into.
