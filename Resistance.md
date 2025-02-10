@@ -1,5 +1,5 @@
 ## Do not comply
-Enemy plan is to dehumanize trans, migrants and women. Minorities are easy scapegoats and attacking them encourages infighting among the majority population. The enemy goal is to erase all but white people, with women devalued for all but child-rearing.
+The enemy plan is Christian Nazism. Targeting trans and migrants encourages civil unrest. They want us attacking each other. Targeting women has started already and ultimately, the goal is to leave only white people with women devalued for all but child-rearing.
 
 Until Congress is dismantled, ignore all executive orders at state, company, and individual level. Most are contested in court, or will be soon. We have a fast-fading window to legally stand against EOs. State your refusal to follow unconstitutional orders. Public schools, libraries and businesses are the most important to stand right now. Their support is visible and encourages greater resistance.
 
