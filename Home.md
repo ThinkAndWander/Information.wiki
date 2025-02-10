@@ -3,7 +3,6 @@ Trump was president in 2016, impeached twice <sup>[[1]](https://en.wikipedia.org
 
 There is now daily, plain evidence of this coup.  
 What's going on? [The logic of destruction](https://snyder.substack.com/p/the-logic-of-destruction)  
-List of Trump's [executive orders](https://en.wikipedia.org/wiki/List_of_executive_orders_in_the_second_presidency_of_Donald_Trump)
 
 ## Stay Informed
 
