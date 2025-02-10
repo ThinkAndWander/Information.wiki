@@ -17,6 +17,8 @@ Reduce surveillance:
 - disconnect the smart dashboard features of the cars you drive
 - curtain your windows so you can't be watched from outside
 - physically disconnect or shutter cameras and microphones when not in use
+- Get a P.O. box so when you provide physical addresses, it's not your house
+- Wear a face mask in public, like you would in Covid
 
 Distrust tech products of publicly-traded companies and corporations which may have microphones and cameras. This includes all listening appliances such as Amazon Home, and smart dashboards in cards. When microphones and camera hardware is not in use, keep it physically disconnected and shuttered so that it can't record even if it was somehow on.
 
@@ -34,7 +36,29 @@ Protect yourself regardless of the regime, up to at least non-gun weapons. If yo
 
 For your house, make hammers and knives available on short notice if needed. You can weaponize chemicals which is a domestic warfare topic beyond this guide, but there are resources out there. Read about possible improvised weapons, like frozen vegetable bags.
 
-## Basic digital hygiene
+## Basic digital hygiene (car)
+The best security is to use a car older than about 2009, and order parts to a friend or P.O. box to service yourself. Newer cars collect data through smart dashboards, and are susceptible to keyfob signal hijacking. If you must drive one with a smart dashboard:
+- Don't register your car or any digital service on the dashboard
+- Don't associate any device with the car via bluetooth, Android Auto, etc. If the car has a dedicated phone plug, you might want to use a USB charger via the cigarette jack instead
+
+## Basic digital hygiene (computer)
+This guide mixes secure habits with the digital normalcy you're used to, and is useful to interface with insecure sites like social media you log into.
+
+**Digital footprint**  
+Everywhere you go you leave data such as logs of your public IP and login attempts, device info, etc.
+
+- Reduce tracking
+  - Get lots of cash from your bank and pay with that instead of, or alongside cards depending on when you need anonymity
+  - Use tracking blockers and adblockers, Firefox still allows it (uBlock Origin)
+  - Clear or prevent accumulation of cross-site cookies in your browser settings
+  - Install apps directly instead of through app stores
+  - Generate temp email addresses for account signup verification by visiting Proton mail, tempmail, or another service
+- Use good passwords
+  - Long, varied, symbols, numbers, mixed caps, not just known words/slang
+  - Use unique passwords so if one site is breached, the data can't be used to try breaking into other sites you use
+- Never sync data to a server or browser, especially passwords and sensitive data like a credit card or address
+- Never sign in with biometrics like face, voice, eye, finger. It gets aggregated and sold illegally
+
 **Operating system**  
 Use a physical computer that has not been used, freshly wiped and reformatted, with a non-vendor version of a feature-stripped distribution of Linux installed as the only operating system. I recommend [Tails OS](https://tails.net/). Keep wireless connectivity offline until the computer is secure, and all information needed has been installed through a trusted USB or other device you control. All unnecessary apps should be removed to reduce tracing attacks and network activity should not be occurring passively. At this point, you may either:
 - use this computer for secure internet access
@@ -52,6 +76,13 @@ Get a small, reliable VPN (virtual private network) service with no servers loca
 Avoid visiting websites that like to aggressively scrape your data. It's probably a good idea to consider U.S. gov websites a similar risk, now. Avoid creating a "digital footprint", i.e. avoid logging in to places, or visiting different sites in one browser session. All of this can be used to track you.
 
 When preparing software, it helps to make sure the listed file signatures match the file signature of the downloaded file before you run it. On Windows, you would open Command Prompt and enter something like `certutil -hashfile "C:\folder\subfolder\item.pdf" SHA512`, with the path of your file and the strategy (this one is SHA-512) associated to the online listing for the file signature. This helps you avoid viruses.
+
+## Basic digital hygiene (phone)
+For a casual phone that has any privacy, buy a Pixel phone and replace the operating system with GrapheneOS using the web installer. Then use F-Droid as the app store instead of Google Play, and never link it to any services. You can install programs on it using debug bridge from your computer. Keep wi-fi off so it doesn't get associated to your phone details.
+
+For something slightly more secure, have a friend who lives a small distance from you go out and use cash to buy a phone that's prepaid on the Mint Mobile network, then reset it to factory default on the phone and then again using a computer. Once it's wiped, turn off Bluetooth and Wi-Fi. When you're downtown or near your friend's house, use public Wi-Fi to buy data using gift cards, using a temp generated mail and a real but far away address. Use a hard-to-guess PIN, never biometrics. Now disable Wi-Fi again and leave it off forever. Especially do not use it at home. Use end-to-end encrypted apps on a VPN for all use. Keep your burner phone completely shut off until needed and only use it when needed. Once it's tied to an event of interest, you might as well throw it away.
+
+No phone connection is anonymous to the government due to how SIM technology works, coupled with network data requests. There *are* anonymous protocols out there, but they're illegal in the USA because we like spying on ourselves. Your best bet is encrypting your voice and data before it gets sent through phone networks.
 
 ## Organized group security
 Individuals rarely possess the resources to fight a regime on their own without being a well-known target. Groups are your friend, but it requires serious consideration.
