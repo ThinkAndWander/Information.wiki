@@ -5,7 +5,7 @@ Until Congress is dismantled, ignore all executive orders at state, company, and
 
 After Congress is dismantled, the regime bears down. Do not live the way they want you to on an interpersonal level, and to all degrees you can, resist within your company.
 
-## Resistance in your occupation
+## Occupational resistance
 See the [Simple Sabotage Field Menu (gov link)](https://www.cia.gov/static/5c875f3ec660e092cf893f60b4a288df/SimpleSabotage.pdf).
 
 Some guidance is dangerous (like arson), some outdated e.g. the use of candles and lamps, and some is automated away, but many principles apply. It's about sabotaging materials that *directly* help the regime, like companies supplying military or assets that empower oppressors, specifically. Don't injure or endanger peers, don't attack food or healthcare.
