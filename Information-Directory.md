@@ -4,9 +4,10 @@ Aggregated data on U.S. citizens is in the hands of Elon per Feb 8th or earlier.
 ### Alternatives
 - [Find alternatives](https://www.opensourcealternative.to/) to corporate software
 - Digital services:
-  - Use [Bluesky](https://bsky.app/), Telegram, Signal and Mastodon instead of Twitter, Meta (Facebook, Snapchat, Instagram)
-  - Use [HERE Maps](https://wego.here.com/) (also for android) and MapQuest instead of Google Maps
-  - Use Linux on computers and GrapheneOS on phones to regain anonymity
+  - Use [Brave Search](https://search.brave.com/), [DuckDuckGo](https://duckduckgo.com) instead of Google or Bing
+  - Use [Bluesky](https://bsky.app/), [Telegram](https://telegram.org/), [Signal](https://signal.org/) and [Mastodon](https://mastodon.social/) instead of Twitter, Meta (Facebook, Snapchat, Instagram)
+  - Use [HERE Maps](https://wego.here.com/) (also for android) and [MapQuest](https://www.mapquest.com/) instead of Google Maps
+  - Use [Linux](https://www.linux.org/pages/download/) on computers and [GrapheneOS](https://grapheneos.org/) on phones to regain anonymity
 - Physical services:
   - Any small service instead of a chain
   - Goodwill and Costco for goods and groceries
