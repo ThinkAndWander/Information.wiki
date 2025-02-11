@@ -20,6 +20,8 @@ Other media to use or follow:
 - substack
 - reddit/r/economiccollapse
 - reddit/r/50501
+- [AMA Update](https://www.youtube.com/playlist?list=PL7ZHBCvG4qscHA_zJUJoq6lWQLypyZuEe) for outbreaks since CDC is quiet
+- [Proj2025 Implementation tracker](https://www.project2025.observer/)
 
 ## Be Involved
 
