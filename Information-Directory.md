@@ -15,8 +15,9 @@ Aggregated data on U.S. citizens is in the hands of Elon per Feb 8th or earlier.
 ### High-value repositories
 - [Wikipedia](https://www.wikipedia.org/) | [Wikibooks](https://www.wikibooks.org/) | [Wikidata](https://www.wikidata.org/)
 - Minerals [Mindat](https://www.mindat.org/)
-- Medicine: [WHO](https://iris.who.int/) | [WPATH Guide](https://wpath.org/publications/soc8/)
+- Medicine: [Outbreak reporting](https://www.youtube.com/playlist?list=PL7ZHBCvG4qscHA_zJUJoq6lWQLypyZuEe) | [WHO](https://iris.who.int/) | [WPATH Guide](https://wpath.org/publications/soc8/)
 
 ### High-value paper books
 - Compendium of vital tables in many fields:  *DeskRef* by Thomas J. Glover, with ISBN 1-886071-06-X
+- Independence and fighting: *The Anarchist's Cookbook* by William Powell, 42nd printing
 - Knots: https://www.gutenberg.org/ebooks/13510
