@@ -28,9 +28,7 @@ Under review
 - NASA: national aeronautics space agency
 
 </details>
-<details><summary><h2>Special Topics</h2></summary>
-
-### Analysis of Current Situations
+<details><summary><h2>Situation Analysis</h2></summary>
 
 **Industry**  
 Many giants in the tech industry have sided with Trump, which can be seen in lists of early adopters of anti-DEI policies. Elon Musk (Twitter, SpaceX, Tesla), Jeff Bezos (Amazon), and Mark Zuckerberg (Meta, Facebook, Instagram, Snapchat, WhatsApp) all sided decisively and proactively with the regime; any tech businesses that attended the inauguration are likely to bend first. This includes Google and Microsoft, with Google having updated to say "Gulf of America" in their maps app on Feb 10th.
@@ -68,6 +66,19 @@ Russell Vought's motives are the same as Project 2025, aka Mandate for Leadershi
 
 The Trump-Elon-Vought regime is a Christo-fascist, nationalist dictatorship running on greed. Its social policies include peer-to-peer fear tactics through targeting and culture war inflammation against minorities (trans and immigrants) and endorsed violence, and overt fear tactics through vague threats of investigation or deportation to prison complexes (Guantanamo, El Salvador). It bears down a Christian influence by increasingly favoring faith, and using DEI like a code-word whose context has shifted from condemning diversity hires to condemning diversity at all. It wants to use propaganda in education and constant loyalist promotion and placement to secure support, including in the military.
 
+</details>
+<details><summary><h2>Special Topics</h2></summary>
+
+### Relevant protests
+- TBD: General Strike U.S., which wants 3.5% of workers to strike indefinitely, last mentioned ~March 15 - [on their site](https://generalstrikeus.com/)
+- Feb 17th: President's Day Protest aka Not My President Day, by 50501 movement - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
+- Feb 5th: The [50501 Movement](<https://en.wikipedia.org/wiki/50501>) (fifty states, fifty protests, 1 day) - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
+- Feb 3rd: [Day Without Immigrants](https://en.wikipedia.org/wiki/Day_Without_Immigrants_(2025)) protest
+department of labor
+
+Many protests occurred, largely by unions of targeted policies, the dismantling or tampering of each agency, and unconstitutional deportation. Federal union protests about unethical firings, the Treasury and Department of Labor protests, and ICE protests are the main examples.
+- The Department of Labor protest succeeded, unlike all others, by physically blocking building access with 100s of people
+
 ### Leadership positions
 [Cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/cabinet-and-cabinet-level-appointments/) | [Sub-cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/sub-cabinet-appointments/) | [Acting cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/designation-of-acting-leaders/) | [Chairmen](https://www.whitehouse.gov/presidential-actions/2025/01/designation-of-chairmen-and-acting-chairmen/)  
 - DOGE: department of government efficiency | Elon Musk, head | Owner of Tesla, Twitter, SpaceX
@@ -75,26 +86,11 @@ The Trump-Elon-Vought regime is a Christo-fascist, nationalist dictatorship runn
 - OPM: office of personnel management | Noah Peters, director | ghost author of early EOs <sup>[[1]](https://www.mediaite.com/news/federal-agency-scrubs-metadata-after-memo-exposes-authors-were-affiliated-with-controversial-project-2025/)</sup>
 - DOD: department of defense | Pete Hegseth, secretary | Fox News anchor and loyalist
 
-### Major 2025 protests
-Feb 5th: The 50501 Movement (fifty states, fifty protests, 1 day) started via reddit/r/50501
+### DOGE team
+Feb 8th leaks to [Business Insider](https://archive.is/2025.02.11-092319/https://www.businessinsider.com/doge-staff-list-white-house-2025-2) and [The Guardian](https://archive.is/2025.02.08-210237/https://www.theguardian.com/us-news/2025/feb/08/elon-musk-doge-team-staff) mentions:  
+Adam Ramada, Austin Raynor, Brad Smith, Chris Young, Edward Coristine, Jacob Altik, Jehn Balajadia, Keenan Kmiec, Kendall Lindemann, Kyle Schutt, Luke Farritor, Stephanie Holmes, Steve Davis. Tom Krause and Marko Elez were around for the treasury heist. Luke Farritor posted for software engineer requests on Discord.
 
-### Unofficially curated DOGE associates
-| <!-- --> | <!-- --> |
-|---------------------|----------------------------|
-| Akash Bobba         | Luke Farritor              |
-| Amanda Scales       | Marko Elez                 |
-| Anthony Armstrong   | Michael Peters             |
-| Baris Akis          | Nicole Hollander           |
-| Branden Spikes      | Riccardo Biasini           |
-| Brian Bjelde        | Russell Vought             |
-| Edward Coristine    | Russell “Rusty” McGranahan |
-| Ethan Shaotran      | Shaun Maguire              |
-| Gautier Cole Killia | Steve Davis                |
-| Gavin Kliger        | Thomas Shedd               |
-| Josh Gruenbaum      | Vinay Hiremath             |
-| Katie Miller        |                            |
-
-Note, DOGE is trying to gain new associates through online application, so this list may be outdated.
+This list will likely increase steadily.
 
 </details>
 
