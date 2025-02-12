@@ -76,7 +76,7 @@ The Trump-Elon-Vought regime is a Christo-fascist, nationalist dictatorship runn
 - Feb 3rd: [Day Without Immigrants](https://en.wikipedia.org/wiki/Day_Without_Immigrants_(2025)) protest
 department of labor
 
-Many protests occurred, largely by unions of targeted policies, the dismantling or tampering of each agency, and unconstitutional deportation. Federal union protests about unethical firings, the Treasury and Department of Labor protests, and ICE protests are the main examples.
+Many protests occurred, largely by unions of targeted policies, the dismantling or tampering of each agency, and unconstitutional deportation. Federal union protests about unethical firings, the Treasury and Department of Labor protests, and [ICE protests](https://en.wikipedia.org/wiki/2025_United_States_protests_against_mass_deportation) are the main examples.
 - The Department of Labor protest succeeded, unlike all others, by physically blocking building access with 100s of people
 
 ### Leadership positions
