@@ -239,9 +239,7 @@ Officially 1-2 weeks later in the [Federal register](https://www.federalregister
 
 Summary – Via abuse of executive orders and memorandums, Trump’s administration organizes a surge of new employees and immediate dismissal of major sections of cabinet, with a hiring freeze and loyalist placement to take over government with background security checks waived. He demands total domestic resource production, ignoring environmental policy. This fuels isolationism which he supports with extreme border security and scapegoating against immigrants and LGBTQ+ minorities. He intends to control Twitter and Meta’s social media sites via loyalism, and is currently angling to control or ban TikTok, with loyalists in DOGE to “advise” the U.S. digital services.
 
-If he succeeds, you may see an artificially-controlled drop in prices. It might continue as resource development ramps. This will distract from the removal of social rights as we continue to ignore the illegal activity being performed.
-
-### Political and social control
+**Jan 20 EO's - Political and social control**
 
 <sup>[[source]](https://en.wikisource.org/wiki/Executive_Order_14148)</sup> _Initial Rescissions of Harmful Executive Orders and Actions_
 - Undoes 68 Biden-era executive orders and 11 memoranda; detailed [here](https://www.jdsupra.com/legalnews/executive-order-initial-rescissions-of-2673856/)
@@ -309,7 +307,7 @@ If he succeeds, you may see an artificially-controlled drop in prices. It might 
 <sup>[[source]](https://en.wikisource.org/wiki/Executive_Order_14155)</sup> _Withdrawing the United States From the World Health Organization_
 - Submits notice to withdraw the U.S. from WHO, which requires one year's notice per existing Congressional joint resolution. It will occur on January 28th, 2026. Another move towards isolationism, and anti-science sentiment
 
-### Resource control
+**Jan 20 EO's - Resource control**
 
 <sup>[[source]](https://en.wikisource.org/wiki/Executive_Order_14156)</sup> _Declaring a National Energy Emergency_
 - Declares a national emergency for extended power. It's intended to identify resources and achieve domestic production of external supplies
@@ -323,7 +321,7 @@ If he succeeds, you may see an artificially-controlled drop in prices. It might 
 <sup>[[source]](https://en.wikisource.org/wiki/Executive_Order_14153)</sup> _Unleashing Alaska's Extraordinary Resource Potential_
 - Declares to expand oil drilling in Alaska, overturning environmental concerns
 
-### Information control
+**Jan 20 EO's - Information control**
 
 <sup>[[source]](https://en.wikisource.org/wiki/Executive_Order_14166)</sup> _Application of Protecting Americans From Foreign Adversary Controlled Applications Act to TikTok_
 - Attempts to extend the availability of TikTok by 75 days despite recent Congressional resolution to ban. This is a reversal of the prior stance and may be a ploy for business partnership or citizen favor
@@ -340,7 +338,7 @@ If he succeeds, you may see an artificially-controlled drop in prices. It might 
 <sup>[[source]](https://www.federalregister.gov/documents/2025/01/28/2025-01904/delivering-emergency-price-relief-for-american-families-and-defeating-the-cost-of-living-crisis)</sup> _Delivering Emergency Price Relief for American Families and Defeating the Cost of Living Crisis_
 - Declares an attempt to specifically improve cost of living for struggling families, which is likely a PR stunt and very unlikely to succeed, given medicine defunding efforts and deregulation
 
-### Christian/National/White Supremacy
+**Jan 20 EO's - Christian/National/White Supremacy**
 
 <sup>[[source]](https://en.wikisource.org/wiki/Executive_Order_14160)</sup> _Protecting the Meaning and Value of American Citizenship_
 - An unconstitutional attempt to end birthright citizenship for anyone with two illegal immigrant parents (the so-called "anchor baby" situation), for anyone 30 days after the order takes effect
