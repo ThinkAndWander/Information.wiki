@@ -17,6 +17,8 @@ Dismantled
 - NIH: national institute of health (Feb 10)
 
 Coordinating
+- DOJ: department of justice (Feb 4)
+- DOH: department of health (Feb 13)
 - DOC: department of commerce (Feb 5)
 - FAA: federal aviation agency (Jan 30)
 - USDT: united states department of the treasury (Feb 2)
@@ -59,7 +61,7 @@ Most people remain aloof to the situation, likely due to decades of exposure to 
 **Regime**  
 Donald Trump's motives appear to be narcissism, a strict Christian bias, condemning LGBT, and mostly revenge against the previous administration for actions taken to investigate his actions, his companies, and his associations with others. He also finds deregulation in his interest. The platform that funded Trump included many tech giants, Elon, members with Russian ties, and members of a Christo-fascist group called the Heritage Foundation. Trump is good at conning people, and is known for frequent, blatant lies and turnabouts. Trump has many ties to Russia as well <sup>[[1]](https://en.wikipedia.org/wiki/Russian_interference_in_the_2016_United_States_elections)</sup> <sup>[[2]](https://en.wikipedia.org/wiki/Mueller_report)</sup> <sup>[[3]](https://en.wikipedia.org/wiki/Links_between_Trump_associates_and_Russian_officials)</sup> <sup>[[4]](https://www.yahoo.com/news/germany-uk-eu-others-pledge-222422265.html)</sup>, and has frequent approval from Putin. He made Kremlin asset (Tulsi Gabbard) the head of national intelligence on Feb 12th, and claims Ukraine belongs to Russia. Personal guess: A deal was struck with tech oligarchs, Russian assets, and Project2025 to help put them in power or increase their power at the expense of America so that he could avoid jail and enact his revenge on those who put him there.
 
-Elon Musk's motives as a South African billionaire entrepreneur appear to align with money and nazism. He seems determined to help Trump do the dirty work of dismantling the government, in exchange for massive profiting through deregulation. Both Trump and Musk, and many of their elected staff have hands in the stock of companies that would benefit from the policies enacted, such as investments in private prison companies, and cryptocurrencies such as $TRUMP. It's likely that buying/selling stock between presidential announcements is being used as a form of inside trading to make quick gains, among several other methods (and now Treasury records, consumer data, and CFPB's records on other private sector companies). Elon is also enacting revenge against departments that investigated, sued, or tried to regulate him and his companies, including the departments of: transportation, interior, justice, agriculture, NLRB, EEOC, CFPB, SEC, Defense, FEC and OGE.
+Elon Musk's motives as a South African billionaire entrepreneur appear to align with money and nazism, and the implementation of the Network State, an extreme political agenda of venture capitalists which is accurate to-date <sup>[[1]](https://www.vcinfodocs.com/day-one-of-venture-capital-takeover)</sup>. He seems determined to help Trump do the dirty work of dismantling the government, in exchange for massive profiting through deregulation. Both Trump and Musk, and many of their elected staff have hands in the stock of companies that would benefit from the policies enacted, such as investments in private prison companies, and cryptocurrencies such as $TRUMP. It's likely that buying/selling stock between presidential announcements is being used as a form of inside trading to make quick gains, among several other methods (and now Treasury records, consumer data, and CFPB's records on other private sector companies). Elon is also enacting revenge against departments that investigated, sued, or tried to regulate him and his companies, including the departments of: transportation, interior, justice, agriculture, NLRB, EEOC, CFPB, SEC, Defense, FEC and OGE.
 
 DOGE was established under Elon with Trump's approval. Their purpose seems to be illegally accessing the data of every agency they interact with, probably for illegal sale. While DOGE claims to only have read access, there is very reasonable suspicion they have write access and are installing backdoors for further data sniffing or editing. Access to the Treasury will likely result in an attempted heist of all the money from the Treasury. There was a claim that Elon bought aggregated data about all U.S. citizens from major data brokers, which could be used to threaten and target them. Consumer data via social security through the Treasury breach can also be used to threaten or target citizens, both in terms of life and money.
 
@@ -75,6 +77,7 @@ The regime is a Christian nationalist, fascist dictatorship running on greed and
 ### Relevant protests
 - TBD: General Strike U.S., which wants 3.5% of workers to strike indefinitely, last mentioned ~March 15 - [on their site](https://generalstrikeus.com/)
 - Feb 17th: President's Day Protest aka Not My President Day, by 50501 movement - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
+- Feb 14th: Protest for trans rights at Stonewall, site of pivotal LGBT riots in 1969
 - Feb 5th: The [50501 Movement](<https://en.wikipedia.org/wiki/50501>) (fifty states, fifty protests, 1 day) - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
 - Feb 3rd: [Day Without Immigrants](https://en.wikipedia.org/wiki/Day_Without_Immigrants_(2025)) protest
 department of labor
@@ -87,7 +90,9 @@ Many protests occurred, largely by unions of targeted policies, the dismantling 
 - DOGE: department of government efficiency | Elon Musk, head | Owner of Tesla, Twitter, SpaceX
 - OMB: office of management and budgeting | Russ Vought, acting director | Project 2025 author
 - OPM: office of personnel management | Noah Peters, director | ghost author of early EOs <sup>[[1]](https://www.mediaite.com/news/federal-agency-scrubs-metadata-after-memo-exposes-authors-were-affiliated-with-controversial-project-2025/)</sup>
-- DOD: department of defense | Pete Hegseth, secretary | Fox News anchor and loyalist
+- DOD: department of defense | Pete Hegseth, secretary | Fox News anchor and loyalist, has a _deus vult_ tattoo
+- DOH: department of health | RFK Jr. | known anti-vax conspiracy theorist
+- DOJ: department of justice | Pam Bondi | Trump's prior impeachment defense lawyer
 
 ### DOGE team
 Feb 8th leaks to [Business Insider](https://archive.is/2025.02.11-092319/https://www.businessinsider.com/doge-staff-list-white-house-2025-2) and [The Guardian](https://archive.is/2025.02.08-210237/https://www.theguardian.com/us-news/2025/feb/08/elon-musk-doge-team-staff) mentions:  
@@ -102,10 +107,13 @@ Presidential actions are unofficially posted at [Whitehouse.gov](https://www.whi
 Officially 1-2 weeks later in the [Federal register](https://www.federalregister.gov/documents/search?conditions%5Btype%5D%5B%5D=PRESDOCU#)
 
 **Feb 13th**
-- The SAVE act is reintroduced in Congress at federal level (mirroring a similarly-named act in Arizona state level), which if passed will enforce proof of citizenship to vote and likely increase difficulty, reduce speed of polls, and prevent trans people and most married women from voting as an aspect of how it's worded. Anyone who fails to prove citizenship at voting may be treated as an illegal immigrant (and thus detained in Guantanamo)
+- One executive order is signed, creating the MAHA committee that will attack medical access for medicine that improves mental conditions, stimulants and weight loss
+- RFK Jr. becomes Director of the Department of Health
+- The SAVE act is reintroduced in Congress at federal level (mirroring a similarly-named act in Arizona state level), which if passed will enforce proof of citizenship to vote and likely increase difficulty, reduce speed of polls, and prevent trans people and most married women from voting as an aspect of how it's worded. Anyone who fails to prove citizenship at voting may be treated as an illegal immigrant (and thus detained in Guantanamo) <<sup>>[[1]](https://www.congress.gov/119/bills/hr22/BILLS-119hr22ih.pdf)</sup>
 
 **Feb 12th**
-- Tulsi Gabbard becomes Director of National Intelligence, despite relations with Russia <sup>[[1]](https://en.wikipedia.org/wiki/Tulsi_Gabbard)</sup>
+- One executive order is signed, which declares foreign affairs be directed to the president <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/one-voice-for-americas-foreign-relations/)</sup>
+- Tulsi Gabbard becomes Director of National Intelligence, despite relations with Russia <sup>[[2]](https://en.wikipedia.org/wiki/Tulsi_Gabbard)</sup>
 - Two Americans are released from Belarus after unspecified deals, and arrive in the U.S. with a third anonymous person. Belarus is tied to Russia
 
 **Feb 11th**  
@@ -130,6 +138,7 @@ Officially 1-2 weeks later in the [Federal register](https://www.federalregister
 - NASA (national aeronautics and space administration) gets accessed by DOGE team
 - DOE (department of education) gets dismantled by DOGE team, ignoring congressional approval requirements. Congress members of government oversight are prevented entry. This includes federal student loan data
 - Marko Elez will be "hired again", says Elon
+- The flag is flown upside down at the Department of State as a universal sign of distress <sup>[[image]](https://github.com/ThinkAndWander/Information/blob/main/2025%2002%2007%20-%20Flag%20Distress.jpg)</sup>
 
 **Feb 6th**
 - Two executive orders are signed, which sanction the International Criminal Court <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/imposing-sanctions-on-the-international-criminal-court/)</sup>, and create a task force to attack "anti-Christian" actions in private sector <sup>[[2]](https://www.whitehouse.gov/presidential-actions/2025/02/eradicating-anti-christian-bias/)</sup>
@@ -150,6 +159,7 @@ Officially 1-2 weeks later in the [Federal register](https://www.federalregister
 - One executive order is signed, which withdraws the USA from UNHRC and removes funding to UNESCO and UNRWA <sup>[[1]](https://en.wikisource.org/wiki/Executive_Order_14199)</sup>
 - One memorandum is signed, which sanctions and demands UN ally support to sanction Iran. This is an anti-Palestinian motive
 - Trump meets with Israeli president and suggests genocide against all occupants in Gaza followed by U.S. territory occupation <sup>[[2]](https://www.independent.co.uk/news/world/americas/us-politics/donald-trump-gaza-statement-full-b2692486.html)</sup>
+- Pam Bondi becomes director of the Department of Justice
 
 **Feb 3rd**
 - Three executive orders are signed, which seeks to create a U.S. wealth fund 
