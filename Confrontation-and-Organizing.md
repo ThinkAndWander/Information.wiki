@@ -2,8 +2,9 @@
 
 ICE:  
 - Stay in your locked vehicle or house if possible
-- Demand a judicial warrant. Know your local judge signature, they will show administrative warrants and lie
-- Record everything, if told to stop, say "I am exercising the right to film public officers"
+- Demand a judicial warrant. Know your local judge's signature, they will show administrative warrants and lie
+  - Don't open doors. View it through a window or tell them to slide it under the door
+- Record everything, if told to stop, say "I am exercising my right to film public officers"
 
 Police:  
 - If you are filming and asked to step back, say "I am stepping back and exercising the right to film public officers"
