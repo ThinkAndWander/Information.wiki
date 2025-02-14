@@ -111,7 +111,7 @@ Officially 1-2 weeks later in the [Federal register](https://www.federalregister
 - DOJ threatens firing anyone who doesn't comply to drop the case against Eric Adams
 - J.D. Vance meets with Germany's Nazi AfD party leader, Alice Weidel and refuses meeting with German Chancellor Olaf Scholz. This is a continued campaign to encourage instability in Europe. 
 - Trump bans the word "felon" from being used by all federal employees or WH visitors <sup>[[image]](https://github.com/ThinkAndWander/Information/blob/main/2025%2002%2014%20-bans%20the%20word%20felon.jpg)</sup>
-- Associated Press is removed from press hearings at the White House (attack on free speech)
+- Associated Press is removed from press hearings at the White House for refusing to say Gulf of America
 
 **Feb 13th**
 - One executive order is signed, creating the MAHA committee that will attack medical access for medicine that improves mental conditions, stimulants and weight loss
