@@ -109,7 +109,7 @@ Officially 1-2 weeks later in the [Federal register](https://www.federalregister
 **Feb 13th**
 - One executive order is signed, creating the MAHA committee that will attack medical access for medicine that improves mental conditions, stimulants and weight loss
 - RFK Jr. becomes Director of the Department of Health
-- The SAVE act is reintroduced in Congress at federal level (mirroring a similarly-named act in Arizona state level), which if passed will enforce proof of citizenship to vote and likely increase difficulty, reduce speed of polls, and prevent trans people and most married women from voting as an aspect of how it's worded. Anyone who fails to prove citizenship at voting may be treated as an illegal immigrant (and thus detained in Guantanamo) <<sup>>[[1]](https://www.congress.gov/119/bills/hr22/BILLS-119hr22ih.pdf)</sup>
+- The SAVE act is reintroduced in Congress at federal level (mirroring a similarly-named act in Arizona state level), which if passed will enforce proof of citizenship to vote and likely increase difficulty, reduce speed of polls, and prevent trans people and most married women from voting as an aspect of how it's worded. Anyone who fails to prove citizenship at voting may be treated as an illegal immigrant (and thus detained in Guantanamo) <sup>[[1]](https://www.congress.gov/119/bills/hr22/BILLS-119hr22ih.pdf)</sup>
 
 **Feb 12th**
 - One executive order is signed, which declares foreign affairs be directed to the president <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/one-voice-for-americas-foreign-relations/)</sup>
