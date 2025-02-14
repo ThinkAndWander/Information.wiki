@@ -232,7 +232,10 @@ Officially 1-2 weeks later in the [Federal register](https://www.federalregister
 - Previous entries of an ADHD study and a governing document are removed from the federal register, illegally one full day before designated removal
 
 **Jan 20th**
-<details><summary>26 executive orders are signed, 12 memoranda, and 4 proclamations</summary>
+- Elon performs the Nazi salute, twice, [on national television](https://www.youtube.com/watch?v=-VfYjPzj1Xw) as he is named for head of DOGE, a temporary advisory council of private citizens with no government agency. ADL (Anti-Defamation League) quickly defends the salute as "an awkward gesture" despite unified recognition among scholars and Nazis <sup>[[1]](https://thehill.com/homenews/administration/5097676-elon-musk-defended-salute-criticism/)</sup>. There is no transparency about who is in DOGE, or what it's doing
+- Per same-day executive orders, the U.S. withdraws from WHO and shuts off the _CBP One_ app used by migrants
+- A memorandum orders federal employees to return to work in-person. This is likely to promote voluntary quitting <sup>[[2]](https://www.whitehouse.gov/presidential-actions/2025/01/return-to-in-person-work/)</sup>
+- 26 executive orders are signed, 12 memoranda, and 4 proclamations
 
 Summary – Via abuse of executive orders and memorandums, Trump’s administration organizes a surge of new employees and immediate dismissal of major sections of cabinet, with a hiring freeze and loyalist placement to take over government with background security checks waived. He demands total domestic resource production, ignoring environmental policy. This fuels isolationism which he supports with extreme border security and scapegoating against immigrants and LGBTQ+ minorities. He intends to control Twitter and Meta’s social media sites via loyalism, and is currently angling to control or ban TikTok, with loyalists in DOGE to “advise” the U.S. digital services.
 
@@ -362,11 +365,3 @@ If he succeeds, you may see an artificially-controlled drop in prices. It might 
 
 <sup>[[source]](https://www.federalregister.gov/documents/2020/12/23/2020-28605/promoting-beautiful-federal-civic-architecture)</sup> _Promoting Beautiful Federal Civic Architecture_
 - Encourages the redesign of all federal buildings, and redundantly declares criminal defacing of statues as illegal. Existing landmarks in public spaces are also subject to updates, e.g. libraries, monuments, and so on. This is likely a big Christian and white supremacist shift, with whitewashing and also a vector for propaganda
-
-</details>
-
-- Elon performs the Nazi salute, twice, [on national television](https://www.youtube.com/watch?v=-VfYjPzj1Xw) as he is named for head of DOGE, a temporary advisory council of private citizens with no government agency. ADL (Anti-Defamation League) quickly defends the salute as "an awkward gesture" despite unified recognition among scholars and Nazis <sup>[[1]](https://thehill.com/homenews/administration/5097676-elon-musk-defended-salute-criticism/)</sup>. There is no transparency about who is in DOGE, or what it's doing
-- By executive order, the U.S. withdraws from WHO
-- A memorandum orders federal employees to return to work in-person. This is likely to promote voluntary quitting <sup>[[2]](https://www.whitehouse.gov/presidential-actions/2025/01/return-to-in-person-work/)</sup>
-
-</details>
