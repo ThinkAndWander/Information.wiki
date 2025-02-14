@@ -25,6 +25,7 @@ Coordinating
 - NTSB: national transportation safety board (Jan 30)
 - FEMA: federal emergency management agency (Feb 8)
 - USDS: united states digital services (Jan 20)
+- GSA: general services administration (Feb 5)
 
 Under review
 - FCPA: foreign corrupt practices act
@@ -155,6 +156,7 @@ Officially 1-2 weeks later in the [Federal register](https://www.federalregister
 
 **Feb 5th**  
 - Two executive orders are signed, which ban transgender individuals from sports <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/keeping-men-out-of-womens-sports/)</sup>, and amends the tariff against China <sup>[[2]](https://www.whitehouse.gov/presidential-actions/2025/02/amendment-to-duties-addressing-the-synthetic-opioid-supply-chain-in-the-peoples-republic-of-china/)</sup>
+- GSA (general services administration) is ordered to sell half of all buildings - this is coordinated with a return-to-work order to force employee firings
 - FAA (federal aviation administration) gets accessed by DOGE team
 - DOC (department of commerce) gets accessed by DOGE team
 - NOAA (national oceanic and atmospheric association) dismantled by DOGE team
