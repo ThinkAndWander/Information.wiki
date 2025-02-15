@@ -107,7 +107,11 @@ This list will likely increase.
 Presidential actions are unofficially posted at [Whitehouse.gov](https://www.whitehouse.gov/news/)  
 Officially 1-2 weeks later in the [Federal register](https://www.federalregister.gov/documents/search?conditions%5Btype%5D%5B%5D=PRESDOCU#)
 
+**Feb 15th**
+- One executive order was signed, which cuts federal funding to schools that require Covid-19 vaccines <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/keeping-education-accessible-and-ending-covid-19-vaccine-mandates-in-schools/)</sup>
+
 **Feb 14th**
+- One executive order was signed, which establishes the National Energy Dominance Council <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/establishing-the-national-energy-dominance-council/)</sup>
 - TikTok and Capcut return to app stores illegally via order from DOJ despite Congressional resolution to ban it; this and the original EO to extend the deadline have me thinking it's the desired state propaganda
 - DOJ threatens firing anyone who doesn't comply to drop the case against anti-immigration NY mayor Eric Adams; the case is about corruption for self-advancement via illegal campaign donations from foreign nationals (Turkey) and other businesspeople
 - J.D. Vance meets with Germany's Nazi AfD party leader, Alice Weidel and refuses meeting with German Chancellor Olaf Scholz. This is a continued campaign to encourage instability in Europe. 
