@@ -87,7 +87,7 @@ Many protests occurred, largely by unions of targeted policies, the dismantling 
 - The Department of Labor protest succeeded, unlike all others, by physically blocking building access with 100s of people
 
 ### Leadership positions
-[Cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/cabinet-and-cabinet-level-appointments/) | [Sub-cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/sub-cabinet-appointments/) | [Acting cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/designation-of-acting-leaders/) | [Chairmen](https://www.whitehouse.gov/presidential-actions/2025/01/designation-of-chairmen-and-acting-chairmen/) | [PIAB](https://www.whitehouse.gov/presidential-actions/2025/02/president-trump-announces-the-presidents-intelligence-advisory-board/)  
+[Cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/cabinet-and-cabinet-level-appointments/) | [Sub-cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/sub-cabinet-appointments/) | [Acting cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/designation-of-acting-leaders/) | [Chairmen](https://www.whitehouse.gov/presidential-actions/2025/01/designation-of-chairmen-and-acting-chairmen/) | [PIAB](https://www.whitehouse.gov/presidential-actions/2025/02/president-trump-announces-the-presidents-intelligence-advisory-board/) | [IGA](https://www.whitehouse.gov/presidential-actions/2025/02/president-trump-announces-appointments-to-the-white-house-office-of-intergovernmental-affairs/)  
 - DOGE: department of government efficiency | Elon Musk, head | Owner of Tesla, Twitter, SpaceX
 - OMB: office of management and budgeting | Russ Vought, acting director | Project 2025 author
 - OPM: office of personnel management | Noah Peters, director | ghost author of early EOs <sup>[[1]](https://www.mediaite.com/news/federal-agency-scrubs-metadata-after-memo-exposes-authors-were-affiliated-with-controversial-project-2025/)</sup>
@@ -107,8 +107,23 @@ This list will likely increase.
 Presidential actions are unofficially posted at [Whitehouse.gov](https://www.whitehouse.gov/news/)  
 Officially 1-2 weeks later in the [Federal register](https://www.federalregister.gov/documents/search?conditions%5Btype%5D%5B%5D=PRESDOCU#)
 
+**Feb 19th**
+- Four executive orders are signed, appointing to IGA (intergovernmental affairs) aka the body that oversees states and tribal land <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/president-trump-announces-appointments-to-the-white-house-office-of-intergovernmental-affairs/)</sup>. The 2nd order appoints to the council of governors <sup>[[2]](https://www.whitehouse.gov/presidential-actions/2025/02/president-trump-announces-appointments-to-the-council-of-governors/)</sup>. The 3rd order lets DOGE dismantle everything the way they already have been <sup>[[3]](https://www.whitehouse.gov/presidential-actions/2025/02/ensuring-lawful-governance-and-implementing-the-presidents-department-of-government-efficiency-regulatory-initiative/)</sup>. The 4th order orders the tear down of several more agencies <sup>[[4]](https://www.whitehouse.gov/presidential-actions/2025/02/commencing-the-reduction-of-the-federal-bureaucracy/)</sup>.
+- Official Whitehouse account on X implies that Trump is king <sup>[[image]](https://github.com/ThinkAndWander/Information/blob/main/2025%2002%2019%20Trump%20indirectly%20declared%20king.png)</sup>
+- The military airplane parts sent to India are sold to Russia against international sanction <sup>[[1]](https://bsky.app/profile/investigate-eu.bsky.social/post/3lilqe3f5ls2a)</sup>
+
+**Feb 18th**
+- Three executive orders are signed, which says all the damage done will be published. This is a demoralization campaign <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/memorandum-for-the-heads-of-executive-departments-and-agencies-7c05/)</sup>. The 2nd order enables in-vitro fertilization for more americans (misdirection) <sup>[[2]](https://www.whitehouse.gov/presidential-actions/2025/02/expanding-access-to-in-vitro-fertilization/)</sup>. The 3rd order demands all independent regulatory agencies perform no action except through direct order of Trump, and is an attempt to halt the remaining government effectively ensuring kingship <sup>[[3]](https://www.whitehouse.gov/presidential-actions/2025/02/ensuring-accountability-for-all-agencies/)</sup>.
+- Nuclear access is given to DOGE associate Luke Farritor who coordinates firing several workers
+
+**Feb 17th**  
+I recorded no news today. There are no listed executive orders.
+
+**Feb 16th**
+- One executive order is signed, declaring emergency in Kentucky and deploying FEMA and homeland security (ICE) as aid <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/president-donald-j-trump-approves-kentucky-emergency-declaration/)</sup>
+
 **Feb 15th**
-- One executive order was signed, which cuts federal funding to schools that require Covid-19 vaccines <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/keeping-education-accessible-and-ending-covid-19-vaccine-mandates-in-schools/)</sup>
+- One executive order is signed, which cuts federal funding to schools that require Covid-19 vaccines <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/keeping-education-accessible-and-ending-covid-19-vaccine-mandates-in-schools/)</sup>
 
 **Feb 14th**
 - One executive order was signed, which establishes the National Energy Dominance Council <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/establishing-the-national-energy-dominance-council/)</sup>
