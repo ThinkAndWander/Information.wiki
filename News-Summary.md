@@ -73,19 +73,7 @@ Tulsi Gabbard has strong ties to Russia and, given Trump and Putin's vocal suppo
 The regime is a Christian nationalist, fascist dictatorship running on greed and imperialist control. Its social policies include peer-to-peer fear tactics through targeting and culture war inflammation against minorities (trans and immigrants) and endorsed violence, and overt fear tactics through vague threats of investigation or deportation to prison complexes (Guantanamo, El Salvador). It bears down a Christian influence by increasingly favoring faith, and using DEI like a code-word whose context has shifted from condemning diversity hires to condemning diversity at all. It wants to use propaganda in education and constant loyalist promotion and placement to secure support, including in the military.
 
 </details>
-<details><summary><h2>Special Topics</h2></summary>
-
-### Relevant protests
-- TBD: General Strike U.S., which wants 3.5% of workers to strike indefinitely, last mentioned ~March 15 - [on their site](https://generalstrikeus.com/)
-- Mar 4th: March forth against Tyranny, by 50501 movement - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
-- Feb 17th: President's Day Protest aka Not My President Day, by 50501 movement - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
-- Feb 14th: Protest for trans rights at Stonewall, site of pivotal LGBT riots in 1969
-- Feb 5th: The [50501 Movement](<https://en.wikipedia.org/wiki/50501>) (fifty states, fifty protests, 1 day) - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
-- Feb 3rd: [Day Without Immigrants](https://en.wikipedia.org/wiki/Day_Without_Immigrants_(2025)) protest
-department of labor
-
-Many protests occurred, largely by unions of targeted policies, the dismantling or tampering of each agency, and unconstitutional deportation. Federal union protests about unethical firings, the Treasury and Department of Labor protests, and [ICE protests](https://en.wikipedia.org/wiki/2025_United_States_protests_against_mass_deportation) are the main examples.
-- The Department of Labor protest succeeded, unlike all others, by physically blocking building access with 100s of people
+<details><summary><h2>Appointed Officials</h2></summary>
 
 ### Leadership positions
 [Cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/cabinet-and-cabinet-level-appointments/) | [Sub-cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/sub-cabinet-appointments/) | [Acting cabinet](https://www.whitehouse.gov/presidential-actions/2025/01/designation-of-acting-leaders/) | [Chairmen](https://www.whitehouse.gov/presidential-actions/2025/01/designation-of-chairmen-and-acting-chairmen/) | [PIAB](https://www.whitehouse.gov/presidential-actions/2025/02/president-trump-announces-the-presidents-intelligence-advisory-board/) | [IGA](https://www.whitehouse.gov/presidential-actions/2025/02/president-trump-announces-appointments-to-the-white-house-office-of-intergovernmental-affairs/)  
@@ -95,6 +83,7 @@ Many protests occurred, largely by unions of targeted policies, the dismantling 
 - DOD: department of defense | Pete Hegseth, secretary | Fox News anchor and loyalist, has a _deus vult_ tattoo
 - DOH: department of health | RFK Jr. | known anti-vax conspiracy theorist
 - DOJ: department of justice | Pam Bondi | Trump's prior impeachment defense lawyer
+- FBI: federal bureau of investigation | Kash Patel | Loyalist and author of propaganda children's books
 
 ### DOGE team
 Feb 8th leaks to [Business Insider](https://archive.is/2025.02.11-092319/https://www.businessinsider.com/doge-staff-list-white-house-2025-2) and [The Guardian](https://archive.is/2025.02.08-210237/https://www.theguardian.com/us-news/2025/feb/08/elon-musk-doge-team-staff) mentions:  
