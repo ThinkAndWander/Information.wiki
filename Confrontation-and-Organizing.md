@@ -2,7 +2,7 @@
 
 ICE:  
 - Stay in your locked vehicle or house if possible
-- Demand a judicial warrant. Know your local judge's signature, they will show administrative warrants and lie
+- Demand a [judicial warrant](https://github.com/ThinkAndWander/Information/blob/main/judicial%20vs%20administrative%20warrant.jpg). Know your local judge's signature, they will show administrative warrants and lie
   - Don't open doors. View it through a window or tell them to slide it under the door
 - Record everything, if told to stop, say "I am exercising my right to film public officers"
 
@@ -22,10 +22,23 @@ Until Congress is dismantled, ignore all executive orders at state, company, and
 
 After Congress is dismantled, the regime bears down. Do not live the way they want you to on an interpersonal level, and to all degrees you can, resist within your company.
 
+## Mentioned Protests and Boycotts
+- Mar 15th: General Strike U.S., which wants 3.5% of workers to strike indefinitely - [on their site](https://generalstrikeus.com/)
+- Mar 4th: March forth against Tyranny, by 50501 movement - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
+- Feb 17th: President's Day Protest aka Not My President Day, by 50501 movement - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
+- Feb 14th: Protest for trans rights at Stonewall, site of pivotal LGBT riots in 1969
+- Feb 5th: The [50501 Movement](<https://en.wikipedia.org/wiki/50501>) (fifty states, fifty protests, 1 day) - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
+- Feb 3rd: [Day Without Immigrants](https://en.wikipedia.org/wiki/Day_Without_Immigrants_(2025)) protest
+
+**Boycotts**: Tesla, Amazon, Twitter, Google, and Walmart are reporting falling sales/usage. Tesla is being boycotted in many EU countries.
+
+Many protests occurred, largely by unions of targeted policies, the dismantling or tampering of each agency, and unconstitutional deportation. Federal union protests about unethical firings, the Treasury and Department of Labor protests, and [ICE protests](https://en.wikipedia.org/wiki/2025_United_States_protests_against_mass_deportation) are the main examples.
+- The Department of Labor protest succeeded, unlike all others, by physically blocking building access with 100s of people
+
 ## Organizing
-Peaceful protest is useless (see 50501 movement).  
-A blanket work strike hurts civilians. This actually helps the regime.  
-Riots invite regime crackdown, unless you Luigi just right.  
+Peaceful protest doesn't enact change, but if you give your Signal username to others it might help.  
+A blanket strike destroys the economy, which helps the regime. Boycott their companies instead.  
+Riots invite regime crackdown, unless you Luigi them all at once.  
 
 The best solutions:
 - targeting and boycotting the infrastructure that enables the oppressors
