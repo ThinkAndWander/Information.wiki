@@ -63,11 +63,14 @@ Everywhere you go you leave data such as logs of your public IP and login attemp
 - Never sign in with biometrics like face, voice, eye, finger. It gets aggregated and sold illegally
 
 **Operating system**  
+
 Use a physical computer that has not been used, freshly wiped and reformatted, with a non-vendor version of a feature-stripped distribution of Linux installed as the only operating system. I recommend [Tails OS](https://tails.net/). Keep wireless connectivity offline until the computer is secure, and all information needed has been installed through a trusted USB or other device you control. All unnecessary apps should be removed to reduce tracing attacks and network activity should not be occurring passively. At this point, you may either:
 - use this computer for secure internet access
 - use this computer for wired LAN access with no wireless card physically present
 
 The choice you make is mutually exclusive.
+
+Note: some prefer Windows or Android OSes due to modernized security habits which Linux lacks. However, these come with the drawback of being closed-source products of corporations who support the regime. Therefore, you're faced with the danger of receiving malicious updates or the weaponization of existing structures in these OSes coupled with a conflicting need to stay up-to-date on security patches. As such I recommend temporary OS installations over all others, but there are hardening tools for Windows <sup>[[1]](https://github.com/AndyFul/Hard_Configurator)</sup> <sup>[[2]](https://www.oo-software.com/en/shutup10)</sup> that provide at least a little security on fresh, vendor-free installs.
 
 **Browser**  
 The less online it is, the better. Use anonymous browsers e.g. the TOR Browser or Mullvad, which are best. Vet the version you choose and if unsure, prefer older copies (but pay attention to security vulnerability patches). If using TOR, try to use .onion sites when available as they're safer. In all cases, the final website knows your public IP address (and therefore, region the computer is from) unless you use a VPN.  
