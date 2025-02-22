@@ -1,7 +1,7 @@
 Current stage: Total judicial branch collapse achieved, next is military control.
 
 ## Context of the coup
-Trump was president in 2016, impeached twice <sup>[[1]](https://en.wikipedia.org/wiki/First_impeachment_of_Donald_Trump)</sup> <sup>[[2]](https://en.wikipedia.org/wiki/Second_impeachment_of_Donald_Trump)</sup>, both acquitted, and convicted for 47 felony cases of withholding secret and top secret information in Mar-a-Lago with evidence that it was widely shared. This is likely where he made deals with Elon and others. The republican party radicalized to work with christo-fascist Project 2025 to form Agenda 47, which is an organized effort to overthrow the government via social tactics and bureaucratic abuses, hallmarked by christo-fascist nationalism.
+Trump was president in 2016, impeached twice <sup>[[1]](https://en.wikipedia.org/wiki/First_impeachment_of_Donald_Trump)</sup> <sup>[[2]](https://en.wikipedia.org/wiki/Second_impeachment_of_Donald_Trump)</sup>, both acquitted, and convicted for 34 felony cases of withholding secret and top secret information in Mar-a-Lago with evidence that it was widely shared. This is likely where he made deals with Elon and others. The republican party radicalized to work with christo-fascist Project 2025 to form Agenda 47, which is an organized effort to overthrow the government via social tactics and bureaucratic abuses, hallmarked by christo-fascist nationalism.
 
 What's going on? [The logic of destruction](https://snyder.substack.com/p/the-logic-of-destruction)  
 
@@ -32,6 +32,7 @@ Resistance through independence
 - start a land co-op to create communal farming and support
 - overcome scarcity and defeat money economy by sharing resources freely via mutual aid
 - use open-source software or at least non-U.S. software and shop local to disempower the dollar
+- donate directly to targeted groups i.e. the flooded farmland in California to reduce bankruptcy land grabs
 
 Resistance through awareness
 - Spread important messages among friends and platforms
