@@ -1,8 +1,11 @@
-[Use privacy software](https://awesome-privacy.xyz)  
-I recommend Tails OS, Tor browser over VPN, qBitTorrent and Ricochet Refresh.
+You probably won't be targeted directly by surveillance unless you're part of a resistance org, although the regime may add AI targeting. Censorship is more likely since it's easier to make companies like Google omit search results. The regime is focused on economic factors, not digital lockdown. You'll probably be fine if you just:
+- use corp alternatives listed in [Information Directory](https://github.com/ThinkAndWander/Information/wiki/Information-Directory/#digital-alternatives)
+- find and open security/privacy settings, turn off telemetry, etc. Guides are easy to find
+- stop reusing passwords or biometrics
+- use a VPN
 
 **Security levels**  
-This is where you should start:
+If you still want security, this is where you should start:
 - for extreme security, secure your environment and discuss only in person or secured radio
 - for high security, use a closed-circuit connection between any number of prepared computers
 - for moderate security, use a trusted, controlled computer following safety protocols
