@@ -2,7 +2,7 @@ You probably won't be targeted directly by surveillance unless you're part of a 
 - use corp alternatives listed in [Information Directory](https://github.com/ThinkAndWander/Information/wiki/Information-Directory/#digital-alternatives)
 - find and open security/privacy settings, turn off telemetry, etc. Guides are easy to find
 - stop reusing passwords or biometrics
-- use a VPN
+- use a VPN, if you feel like it then use VMs
 
 **Security levels**  
 If you still want security, this is where you should start:
@@ -114,6 +114,7 @@ Telling members only what they need in order to function keeps operations secure
 - trust in both hardware function and distributor's policies:
   - search distributor and your nation's history for related tampering / surveillance
   - peripherals are rotated only as needed and are also vetted
+  - Intel and AMD chips provide physical circuit backdoors with shutdown contingencies if made inactive. Use open firmware manufacturers
 - physically remove any network/wi-fi card and disconnect USB ports
 - use a stripped, trustable, non-vendor version of command-line-only Linux
 - all computers that store or handle data follow "offline data handling" strategy
