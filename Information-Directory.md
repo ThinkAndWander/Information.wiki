@@ -10,7 +10,7 @@ Aggregated data on U.S. citizens is in the hands of Elon per Feb 8th or earlier.
   - Use [Linux](https://www.linux.org/pages/download/) on computers and [GrapheneOS](https://grapheneos.org/) on phones to regain anonymity
 - Physical services:
   - Any small service instead of a chain
-  - Goodwill and Costco for goods and groceries
+  - Goodwill, Costco and farmers' markets for goods and groceries
 
 ### High-value repositories
 - [Wikipedia](https://www.wikipedia.org/), [Wikibooks](https://www.wikibooks.org/) for freeform encyclopedic content
