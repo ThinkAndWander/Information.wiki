@@ -11,17 +11,15 @@ Stop using Twitter and corporate software services. Stop using any network owned
 **Use Bluesky!** It jumped 28 million users (15x what it had) in just months. It's the de facto resistance network.
 
 Accounts to follow for news on [Bluesky](https://bsky.app/):
-- [Alt National Park Service](https://bsky.app/profile/altnps.bsky.social)
+- [Alt Park Service](https://bsky.app/profile/altnps.bsky.social), [Alt Institute of Health](https://bsky.app/profile/altnih4science.bsky.social)
+- [American Civil Liberties Union](https://bsky.app/profile/aclu.org), [50/50/1 Movement](https://bsky.app/profile/50501movement.bsky.social), [General Strike US](https://bsky.app/profile/generalstrikeus.bsky.social), [Indivisible.org](https://bsky.app/profile/indivisible.org)
 - [Timothy Snyder](https://bsky.app/profile/timothysnyder.bsky.social)
-- [American Civil Liberties Union](https://bsky.app/profile/aclu.org)
-- [50/50/1 Movement](https://bsky.app/profile/50501movement.bsky.social)
-- [General Strike US](https://bsky.app/profile/generalstrikeus.bsky.social)
 
 Other media to use or follow:
-- [substack](https://substack.com/discover)
-- [reddit/r/50501](https://www.reddit.com/r/50501/)
-- [AMA Update](https://www.youtube.com/playlist?list=PL7ZHBCvG4qscHA_zJUJoq6lWQLypyZuEe) for outbreaks since CDC was hushed
 - [Proj2025 Implementation tracker](https://www.project2025.observer/)
+- Reddits r/ [50501](https://www.reddit.com/r/50501/) [fednews](https://www.reddit.com/r/fednews/) [economiccollapse](https://www.reddit.com/r/economiccollapse/)
+- [substack](https://substack.com/discover)
+- [AMA Update](https://www.youtube.com/playlist?list=PL7ZHBCvG4qscHA_zJUJoq6lWQLypyZuEe) for outbreaks since CDC was hushed
 
 ## Be Involved
 
