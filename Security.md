@@ -45,7 +45,7 @@ The best security is to use a car older than about 2009, and order parts to a fr
 - Don't associate any device with the car via bluetooth, Android Auto, etc. If the car has a dedicated phone plug, you might want to use a USB charger via the cigarette jack instead
 
 ## Basic digital hygiene (computer)
-This guide mixes secure habits with the digital normalcy you're used to, and is useful to interface with insecure sites like social media you log into.
+This guide mixes secure habits with the digital normalcy you're used to, and is useful to interface with insecure sites like social media you log into, your employer's mandatory apps, etc. See [defensive checklist](https://defensivecomputingchecklist.com/) for assorted concerns
 
 **Digital footprint**  
 Everywhere you go you leave data such as logs of your public IP and login attempts, device info, etc.
