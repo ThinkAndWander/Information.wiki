@@ -1,5 +1,5 @@
 ### Reduce tracking and data sale
-Aggregated data on U.S. citizens is in the hands of Elon per Feb 8th or earlier. If you want less of that, [opt out](https://www.vice.com/en/article/how-to-get-off-data-broker-and-people-search-sites-pipl-spokeo/) in the future.
+Aggregated data on U.S. citizens is in the hands of Elon per Feb 8th or earlier. If you want less of that, [opt out](https://www.vice.com/en/article/how-to-get-off-data-broker-and-people-search-sites-pipl-spokeo/) in the future.  
 
 ### Digital Alternatives
 - Find alternatives to corporate software [here](https://www.opensourcealternative.to/) and [here](https://github.com/sindresorhus/awesome?tab=readme-ov-file#contents)
