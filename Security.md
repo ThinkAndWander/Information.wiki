@@ -1,55 +1,57 @@
-You probably won't be targeted directly by surveillance unless you're part of a resistance org, although the regime may add AI targeting. Censorship is more likely since it's easier to make companies like Google omit search results. The regime is focused on economic factors, not digital lockdown. You'll probably be fine if you just:
-- use corp alternatives listed in [Information Directory](https://github.com/ThinkAndWander/Information/wiki/Information-Directory/#digital-alternatives)
-- find and open security/privacy settings, turn off telemetry, etc. Guides are easy to find
-- stop reusing passwords or biometrics
-- use a VPN, if you feel like it then use VMs
+The first section is the most important. The rest is about surveillance/censorship, but you're not likely to lose access to utilities and internet (at least not for now).
 
-**Security levels**  
-If you still want security, this is where you should start:
-- for extreme security, secure your environment and discuss only in person or secured radio
-- for high security, use a closed-circuit connection between any number of prepared computers
-- for moderate security, use a trusted, controlled computer following safety protocols
-- for casual contexts, follow your normal browsing activity
+<details><summary><h2> Active threats </h2></summary>
 
-## Physical security
-**Managing your presence**  
-This step occurs before you choose a level of security.
+### Danger to transgender people
+Context: The regime is suppressing the existence of transgender people by attacking information and references to them, access to medicine used by trans people, denying passports and more.
 
-Reduce surveillance:
-- dispose of voice listening devices, such as Amazon Home
-- disconnect the smart dashboard features of the cars you drive
-- curtain your windows so you can't be watched from outside
-- physically disconnect or shutter cameras and microphones when not in use
-- Get a P.O. box so when you provide physical addresses, it's not your house
-- Wear a face mask in public, like you would in Covid
+If you are nonbinary/transgender, consider managing your presentation in unsafe public spaces, preferring unisex clothing as needed. HRT users should order in advance if possible (there are [third party suppliers](https://diyhrt.wiki/transfem#sources)). There are sanctuary states and cities if you fear persecution; the West Coast is likely the best place in the U.S. for it.  
 
-Distrust tech products of publicly-traded companies and corporations which may have microphones and cameras. This includes all listening appliances such as Amazon Home, and smart dashboards in cards. When microphones and camera hardware is not in use, keep it physically disconnected and shuttered so that it can't record even if it was somehow on.
+---  
+### Danger to immigrants and targeted ethnicities (Mexican, Latino)
+Context: The regime has confirmed the use of ICE raids and arrests on *suspicion* of illegal immigrant status, sending victims to prison complexes like Guantanamo.
 
-Chances are you're not paranoid and you use insecure computers and phones, which is ok for casual use. Keep your casual internet, banking, and bills activity there. Only secure the activity that needs it. This keeps you inconspicuous. Do not use phones for anything serious.
+Do not interact with ICE agents, see [Authority Confrontation](https://github.com/ThinkAndWander/Information/wiki/Confrontation-and-Organizing#authority-confrontation)). In case you might get accused of illegality, scan your legal docs (SSN card, birth certificate or other docs proving your presence in the USA is legal). Order official legal copies and entrust them to a family member so they can vouch if you're declared an illegal immigrant.
 
-While in public:
-- wear a face mask to avoid contagion and face identification
-- drive a private vehicle when possible for anonymity
-- dress and act in an inconspicuous manner
-- do not engage sensitive contacts or resources in monitored places
-- prefer streets and locations with low camera presence
+---  
+### Access to medicine
+Context: The regime attacks science and medicine. It has gutted science agencies, denounced medicine, and attacked its production for mental conditions such as ADHD, bipolarism, manic disorders and more.
 
-**Physical self-defense**  
-Protect yourself regardless of the regime, up to at least non-gun weapons. If you can legally get a gun, do so. Take training. If not, consider self defense training and pepperspray, tasers, or a bullet-proof vest.
+If you rely on medicines that might get banned or have their supply cut, consider ordering in advance. Most chemicals are shelf-stable but lose potency after a year or two. Also refresh your medical kits (see [this](https://www.webmd.com/first-aid/how-to-build-an-emergency-kit)).
 
-For your house, make hammers and knives available on short notice if needed. You can weaponize chemicals which is a domestic warfare topic beyond this guide, but there are resources out there. Read about possible improvised weapons, like frozen vegetable bags.
+Vaccines and masks may also be in danger of supply shortage. Measles and tuberculosis has developed in Texas and Kentucky; get the measles vaccine if you haven't yet. Tuberculosis has little in the way of vaccination. Order at least a few N95 masks if you can, otherwise cloth or carbon filters help avoid air transmission.
 
-## Basic digital hygiene (car)
+---  
+### Economic
+Context: The regime attacks consumer protections. It has gutted the CFPB, so banks may repeat the major economic crash of 2008. The various actions it does to attack the economy are likely a deliberate attempt to crash it.
+
+Transfer funds from private banks to a credit union, disconnect crypto/stock/money apps from bank account and review your remaining payment platforms and which services have access. If you can, diversify into foreign currency or precious metals and withdraw a pool of US Dollars as emergency.
+
+If your job relies on grants, or if you rely on Medicaid/medicare/tricare or SSI, you may lose pay. Consider other jobs, family, and support groups you could rely on in case this happens, and make steps towards remaining secure.
+
+---  
+### Food  
+Context: The regime indirectly hurts food. It is deregulating food safety and has gutted several agencies that help with disease outbreaks, and has released water to damage the cropland in California's central valley so they can buy it back after farmers submit bankruptcy.
+
+You can live on rice and beans. Consider getting bags of these as well as flour and grain, canned goods, nuts, vacuum-sealed frozen goods and active dry yeast, and dehydrated foods. You can prepare these yourself with a food dehydrator, canning pot (there are mason jar vacuum canners for simplicity), or a freeze dryer. Pickling also works. If you can, get up to one year's worth of food stored this way. Bags should be placed in solid containers to avoid insects. You can also get vitamin supplements in case, especially iron and vitamin C. They often last longer chilled.
+
+</details>
+
+<details><summary><h2> Security, Car </h2></summary>
+
 The best security is to use a car older than about 2009, and order parts to a friend or P.O. box to service yourself. Newer cars collect data through smart dashboards, and are susceptible to keyfob signal hijacking. If you must drive one with a smart dashboard:
 - Don't register your car or any digital service on the dashboard
 - Don't associate any device with the car via bluetooth, Android Auto, etc. If the car has a dedicated phone plug, you might want to use a USB charger via the cigarette jack instead
 
-## Basic digital hygiene (computer)
-This guide mixes secure habits with the digital normalcy you're used to, and is useful to interface with insecure sites like social media you log into, your employer's mandatory apps, etc. See [defensive checklist](https://defensivecomputingchecklist.com/) for assorted concerns
+</details>
+<details><summary><h2> Security, Computer </h2></summary>
+
+You can use this guide to add some secure habits with your daily life digital presence. An idea of serious security for computers is provided below this section.
 
 **Digital footprint**  
 Everywhere you go you leave data such as logs of your public IP and login attempts, device info, etc.
 
+- Follow advice in [Digital Alternatives](https://github.com/ThinkAndWander/Information/wiki/Information-Directory#digital-alternatives)
 - Reduce tracking
   - Get lots of cash from your bank and pay with that instead of, or alongside cards depending on when you need anonymity
   - Use tracking blockers and adblockers, Firefox still allows it (uBlock Origin)
@@ -83,35 +85,9 @@ Avoid visiting websites that like to aggressively scrape your data. It's probabl
 
 When preparing software, it helps to make sure the listed file signatures match the file signature of the downloaded file before you run it. On Windows, you would open Command Prompt and enter something like `certutil -hashfile "C:\folder\subfolder\item.pdf" SHA512`, with the path of your file and the strategy (this one is SHA-512) associated to the online listing for the file signature. This helps you avoid viruses.
 
-## Basic digital hygiene (phone)
-Right now: delete the app `Android System SafetyCore`. It's from late January and has all permissions, will install regardless of SLA and is VERY likely spyware.
+</details>
+<details><summary><h2> Security, Computer (advanced) </h2></summary>
 
-For a casual phone that has any privacy, buy a Pixel phone and replace the operating system with GrapheneOS using the web installer. Then use F-Droid as the app store instead of Google Play, and never link it to any services. You can install programs on it using debug bridge from your computer. Keep wi-fi off so it doesn't get associated to your phone details.
-
-For something slightly more secure, have a friend who lives a small distance from you go out and use cash to buy a phone that's prepaid on the Mint Mobile network, then reset it to factory default on the phone and then again using a computer. Once it's wiped, turn off Bluetooth and Wi-Fi. When you're downtown or near your friend's house, use public Wi-Fi to buy data using gift cards, using a temp generated mail and a real but far away address. Use a hard-to-guess PIN, never biometrics. Now disable Wi-Fi again and leave it off forever. Especially do not use it at home. Use end-to-end encrypted apps on a VPN for all use. Keep your burner phone completely shut off until needed and only use it when needed. Once it's tied to an event of interest, you might as well throw it away.
-
-No phone connection is anonymous to the government due to how SIM technology works, coupled with network data requests. There *are* anonymous protocols out there, but they're illegal in the USA because we like spying on ourselves. Your best bet is encrypting your voice and data before it gets sent through phone networks.
-
-## Organized group security
-Individuals rarely possess the resources to fight a regime on their own without being a well-known target. Groups are your friend, but it requires serious consideration.
-
-Vetting recipients:
-- follow need-to-know principles
-- ideally, they should be known for some time and background-checked
-- evaluate the conditions of how you met to ensure no ulterior motives
-- identify their interest and ideal involvement
-
-Communications:
-- for digital communication, follow security guidance on this page
-- create channels to separate levels of knowledge and members use different aliases on each level
-- indicate when you arrive and leave from a non-secured location i.e. public
-
-**Need to know basis**  
-All group members should identify themselves only by an alias in communications, and a single individual should have a different alias for each channel of information they talk. If that alias may be compromised, strategize to start using a new one, and avoid activity that draws association to the old.
-
-Telling members only what they need in order to function keeps operations secure. Change meeting locations, aliases, and passwords when there is any threat of identification. Multi-segment passwords where each person knows only part of it are best because it's resilient to interrogation and gives you time to rotate the password.
-
-## Digital security (in depth)
 **For a secure offline computer**  
 - used for high security data
 - all computers involved must have not been used before in any capacity
@@ -191,5 +167,66 @@ Telling members only what they need in order to function keeps operations secure
 - consider different computers for long term vs. short term storage vs. transfer
 - use only RAM for transfer-only computers so they cannot store data by accident
 
-## Radio security
-I don't know enough to describe how to safely use ham radio. I'm sure it's useful for listening to private lines, though, and is worth looking into.
+</details>
+<details><summary><h2> Security, Phone </h2></summary>
+
+Immediate: delete the app `Android System SafetyCore`. It was rogue-installed by Google LLC late Jan-Feb to all Android phones, bypassing mobile data preferences to download and it scans images "for porn". It is *very* likely Google-sponsored spyware.
+
+For a casual phone that has any privacy, buy a Pixel phone and replace the operating system with GrapheneOS using the web installer. Then use F-Droid as the app store instead of Google Play, and never link it to any services. You can install programs on it using debug bridge from your computer. Keep wi-fi off so it doesn't get associated to your phone details.
+
+For something slightly more secure, have a friend who lives a small distance from you go out and use cash to buy a phone that's prepaid on the Mint Mobile network, then reset it to factory default on the phone and then again using a computer. Once it's wiped, turn off Bluetooth and Wi-Fi. When you're downtown or near your friend's house, use public Wi-Fi to buy data using gift cards, using a temp generated mail and a real but far away address. Use a hard-to-guess PIN, never biometrics. Now disable Wi-Fi again and leave it off forever. Especially do not use it at home. Use end-to-end encrypted apps on a VPN for all use. Keep your burner phone completely shut off until needed and only use it when needed. Once it's tied to an event of interest, you might as well throw it away.
+
+No phone connection is anonymous to the government due to how SIM technology works, coupled with network data requests. There *are* anonymous protocols out there, but they're illegal in the USA because we like spying on ourselves. Your best bet is encrypting your voice and data before it gets sent through phone networks.
+
+</details>
+<details><summary><h2> Security, Physical </h2></summary>
+
+**Managing your presence**  
+This step occurs before you choose a level of security.
+
+Reduce surveillance:
+- dispose of voice listening devices, such as Amazon Home
+- disconnect the smart dashboard features of the cars you drive
+- curtain your windows so you can't be watched from outside
+- physically disconnect or shutter cameras and microphones when not in use
+- Get a P.O. box so when you provide physical addresses, it's not your house
+- Wear a face mask in public, like you would in Covid
+
+Distrust tech products of publicly-traded companies and corporations which may have microphones and cameras. This includes all listening appliances such as Amazon Home, and smart dashboards in cards. When microphones and camera hardware is not in use, keep it physically disconnected and shuttered so that it can't record even if it was somehow on.
+
+Chances are you're not paranoid and you use insecure computers and phones, which is ok for casual use. Keep your casual internet, banking, and bills activity there. Only secure the activity that needs it. This keeps you inconspicuous. Do not use phones for anything serious.
+
+While in public:
+- wear a face mask to avoid contagion and face identification
+- drive a private vehicle when possible for anonymity
+- dress and act in an inconspicuous manner
+- do not engage sensitive contacts or resources in monitored places
+- prefer streets and locations with low camera presence
+
+**Physical self-defense**  
+Protect yourself regardless of the regime, up to at least non-gun weapons. If you can legally get a gun, do so. Take training. If not, consider self defense training and pepperspray, tasers, or a bullet-proof vest.
+
+For your house, make hammers and knives available on short notice if needed. You can weaponize chemicals which is a domestic warfare topic beyond this guide, but there are resources out there. Read about possible improvised weapons, like frozen vegetable bags.
+
+</details>
+<details><summary><h2> Security, Organized groups </h2></summary>
+
+Individuals rarely possess the resources to fight a regime on their own without being a well-known target. Groups are your friend, but it requires serious consideration.
+
+Vetting recipients:
+- follow need-to-know principles
+- ideally, they should be known for some time and background-checked
+- evaluate the conditions of how you met to ensure no ulterior motives
+- identify their interest and ideal involvement
+
+Communications:
+- for digital communication, follow security guidance on this page
+- create channels to separate levels of knowledge and members use different aliases on each level
+- indicate when you arrive and leave from a non-secured location i.e. public
+
+**Need to know basis**  
+All group members should identify themselves only by an alias in communications, and a single individual should have a different alias for each channel of information they talk. If that alias may be compromised, strategize to start using a new one, and avoid activity that draws association to the old.
+
+Telling members only what they need in order to function keeps operations secure. Change meeting locations, aliases, and passwords when there is any threat of identification. Multi-segment passwords where each person knows only part of it are best because it's resilient to interrogation and gives you time to rotate the password.
+
+</details>
