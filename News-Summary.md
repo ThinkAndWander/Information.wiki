@@ -97,6 +97,9 @@ This list will likely increase.
 Presidential actions are unofficially posted at [Whitehouse.gov](https://www.whitehouse.gov/news/)  
 Officially 1-2 weeks later in the [Federal register](https://www.federalregister.gov/documents/search?conditions%5Btype%5D%5B%5D=PRESDOCU#)
 
+**Feb 23rd**
+- Kash Patel tells employees not to respond to Elon's productivity inquiry email. This indicates some internal struggle for power is underway
+
 **Feb 19th**
 - Four executive orders are signed, appointing to IGA (intergovernmental affairs) aka the body that oversees states and tribal land <sup>[[1]](https://www.whitehouse.gov/presidential-actions/2025/02/president-trump-announces-appointments-to-the-white-house-office-of-intergovernmental-affairs/)</sup>. The 2nd order appoints to the council of governors <sup>[[2]](https://www.whitehouse.gov/presidential-actions/2025/02/president-trump-announces-appointments-to-the-council-of-governors/)</sup>. The 3rd order lets DOGE dismantle everything the way they already have been <sup>[[3]](https://www.whitehouse.gov/presidential-actions/2025/02/ensuring-lawful-governance-and-implementing-the-presidents-department-of-government-efficiency-regulatory-initiative/)</sup>. The 4th order orders the tear down of several more agencies <sup>[[4]](https://www.whitehouse.gov/presidential-actions/2025/02/commencing-the-reduction-of-the-federal-bureaucracy/)</sup>.
 - Official Whitehouse account on X implies that Trump is king <sup>[[image]](https://github.com/ThinkAndWander/Information/blob/main/2025%2002%2019%20Trump%20indirectly%20declared%20king.png)</sup>
