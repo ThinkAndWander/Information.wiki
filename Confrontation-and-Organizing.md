@@ -25,6 +25,7 @@ After Congress is dismantled, the regime bears down. Do not live the way they wa
 ## Mentioned Protests and Boycotts
 - Mar 15th: General Strike U.S., which wants 3.5% of workers to strike indefinitely - [on their site](https://generalstrikeus.com/)
 - Mar 4th: March forth against Tyranny, by 50501 movement - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
+- Feb 28th: "Economic Blackout", spend nothing on this day, by 50501 Movement/The People's Union - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)
 - Feb 17th: President's Day Protest aka Not My President Day, by 50501 movement - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
 - Feb 14th: Protest for trans rights at Stonewall, site of pivotal LGBT riots in 1969
 - Feb 5th: The [50501 Movement](<https://en.wikipedia.org/wiki/50501>) (fifty states, fifty protests, 1 day) - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
