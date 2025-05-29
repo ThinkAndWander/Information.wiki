@@ -94,6 +94,8 @@ This list will likely increase.
 </details>
 
 ## News
+⚠️`This feed is not maintained since february 23rd. Things have continued for months since then. Please find up-to-date reliable sources.`
+
 Presidential actions are unofficially posted at [Whitehouse.gov](https://www.whitehouse.gov/news/)  
 Officially 1-2 weeks later in the [Federal register](https://www.federalregister.gov/documents/search?conditions%5Btype%5D%5B%5D=PRESDOCU#)
 
