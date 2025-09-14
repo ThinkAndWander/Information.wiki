@@ -1,18 +1,20 @@
-Current stage: Total judicial branch collapse achieved, next is military control.
+Current stage: (September) Judicial is in-line, state and military control comes next with early examples of it so far.
 
 ## Context of the coup
-Trump was president in 2016, impeached twice <sup>[[1]](https://en.wikipedia.org/wiki/First_impeachment_of_Donald_Trump)</sup> <sup>[[2]](https://en.wikipedia.org/wiki/Second_impeachment_of_Donald_Trump)</sup>, both acquitted, and convicted for 34 felony cases of withholding secret and top secret information in Mar-a-Lago with evidence that it was widely shared. This is likely where he made deals with Elon and others. The republican party radicalized to work with christo-fascist Project 2025 to form Agenda 47, which is an organized effort to overthrow the government via social tactics and bureaucratic abuses, hallmarked by christo-fascist nationalism.
+Trump was president in 2016, impeached twice <sup>[[1]](https://en.wikipedia.org/wiki/First_impeachment_of_Donald_Trump)</sup> <sup>[[2]](https://en.wikipedia.org/wiki/Second_impeachment_of_Donald_Trump)</sup>, both acquitted, and convicted for 34 felony cases <sup>[[3]](https://www.npr.org/2024/05/30/g-s1-1848/trump-hush-money-trial-34-counts)</sup> <sup>[[4]](https://en.wikipedia.org/wiki/Indictments_against_Donald_Trump)</sup> of withholding secret and top secret information in Mar-a-Lago with evidence that it was widely shared. This is likely where he made deals with Elon and others. The republican party radicalized to work with christo-fascist Project 2025 to form Agenda 47, which is an organized effort to overthrow the government via social tactics and bureaucratic abuses, hallmarked by christo-fascist nationalism. The general tactics are scapegoating, denying accountability by blaming the opposing party, and making empty promises to achieve now, depending on the truth to have less popularity in media.
 
 What's going on? [The logic of destruction](https://snyder.substack.com/p/the-logic-of-destruction)  
+Big-picture prediction: [Competitive authoritarianism](https://ash.harvard.edu/wp-content/uploads/2025/03/Levitsky-Way-2025-The-Path-to-American-Authoritarianism-What-Comes-After-Democratic-Breakdown.pdf)
 
 ## Stay Informed
 
-Stop using Twitter and corporate software services. Stop using any network owned or coordinating with FOX News.  
-**Use Bluesky!** It jumped 28 million users (15x what it had) in just months. It's the de facto resistance network.
+Major corporate services and tech will be turning their policies. Read changes in privacy policy and terms of use. Generally, don't use X ("Twitter") or TruthSocial as those function like state-owned media. Stop using any network owned or coordinating with FOX News for the same reasons. Bluesky, Signal, Mastodon, Reddit and Telegram all have circles of awareness you may join to stay be connected.
 
-Accounts to follow for news on [Bluesky](https://bsky.app/):
+Protests like No King's Day were valuable in demonstrating public awareness, as is the South Park show's recent successful season. The 50501 grassroots movement is effectively scheduling all-state protests that are worth attending as often as possible.
+
+Following the news is important. Here are a variety of sources from Bluesky:
 - [Alt Park Service](https://bsky.app/profile/altnps.bsky.social), [Alt Institute of Health](https://bsky.app/profile/altnih4science.bsky.social)
-- [American Civil Liberties Union](https://bsky.app/profile/aclu.org), [50/50/1 Movement](https://bsky.app/profile/50501movement.bsky.social), [General Strike US](https://bsky.app/profile/generalstrikeus.bsky.social), [Indivisible.org](https://bsky.app/profile/indivisible.org)
+- [50/50/1 Movement](https://bsky.app/profile/50501movement.bsky.social), [American Civil Liberties Union](https://bsky.app/profile/aclu.org), [General Strike US](https://bsky.app/profile/generalstrikeus.bsky.social), [Indivisible.org](https://bsky.app/profile/indivisible.org)
 - [Timothy Snyder](https://bsky.app/profile/timothysnyder.bsky.social)
 
 Other media to use or follow:
@@ -24,7 +26,9 @@ Other media to use or follow:
 
 ## Be Involved
 
-This coup won't end without vigilantism or total public awareness and resistance, which always comes after the regime bears down. Congress is ignored and can only ask military who is under enemy control to remove the enemy, so law has failed. We need to prepare resistance now. Here's how:
+This coup will end either in an authoritarian dictatorship or a two-party authoritarian power struggle if not for public awareness and resistance which will only come generalized after the regime bears down. Congress is partisan in-favor of Trump by a slim margin, and both parties vote in party lines. The Supreme Court tends to rule in favor of Trump, with most opposition from lower courts, which they overturn or block. Those opposing forces are investigated, like media and important people in the democratic party's chain of command, to scare them down. As a result, Congress has the power to slow, but not break the oncoming regime, and forced removal from office depends on a non-partisan military, of which the Secretary of Defense, who is a loyalist, decides.
+
+Law alone will not end this struggle. Effective resistance works to unravel the conditions that led us here.
 
 Resistance through independence
 - learn trades like homesteading and carpentry to secure the means of production
@@ -44,9 +48,11 @@ Resistance through awareness
 Resistance through civil unrest
 - Build your own trust network!
 - Follow and join protests, strikes, and meetings
-- Buy combat supplies and materials to prepare for domestic warfare (still legal!)
+- Buy combat supplies and materials to prepare for domestic warfare
 - Learn and share about operational security, geography, and warfare topics
 - Send false, believable info to anonymous tip websites that target resistance
 - Occupy or dismantle the architecture that empowers the dictatorship
 
-Most activism organizations depend on the dollar and aren't the solution, but they help connect to others. Create highly localized networking. Start with your friends, and extend through people you meet in mutual aid groups. You can start one even with nothing but agreements to join. The way to defeat the regime is by disenfranchising the dollar, and it starts with independence from the dollar.
+Usually, undoing a power struggle in a situation like the USA depends on an established opposition with wealth and power, so identifying critical anti-Trump orgs, unions and journalists is valuable. Joining and coordinating with those powers can result in drafted legislation at state level, with the platform to get petition signatures and the attention of local governments. An org that fights for local legislation is a best bet. I have no advice for inter-state unification. These orgs also empower grassroots organization by spreading awareness, and those like the 50/50/1 No King's day protests are far from useless.
+
+Beyond organizations, you can create localized networks. Humans are wired to spread info best by word of mouth through peer-to-peer friends. Start with them, and extend through people you meet in mutual aid groups or online who're in your area. You can start a network with no requirements beyond the agreement to join. Independence from the dollar, in all its forms, mitigates the threat of dependence on a bent government.
