@@ -7,7 +7,6 @@ What's going on? [The logic of destruction](https://snyder.substack.com/p/the-lo
 Big-picture prediction: [Competitive authoritarianism](https://ash.harvard.edu/wp-content/uploads/2025/03/Levitsky-Way-2025-The-Path-to-American-Authoritarianism-What-Comes-After-Democratic-Breakdown.pdf)
 
 ## Stay Informed
-
 Major corporate services and tech will be turning their policies. Read changes in privacy policy and terms of use. Generally, don't use X ("Twitter") or TruthSocial as those function like state-owned media. Stop using any network owned or coordinating with FOX News for the same reasons. Bluesky, Signal, Mastodon, Reddit and Telegram all have circles of awareness you may join to stay be connected.
 
 Protests like No King's Day were valuable in demonstrating public awareness, as is the South Park show's recent successful season. The 50501 grassroots movement is effectively scheduling all-state protests that are worth attending as often as possible.
@@ -25,7 +24,6 @@ Other media to use or follow:
 - [AMA Update](https://www.youtube.com/playlist?list=PL7ZHBCvG4qscHA_zJUJoq6lWQLypyZuEe) for outbreaks since CDC was hushed
 
 ## Be Involved
-
 This coup will end either in an authoritarian dictatorship or a two-party authoritarian power struggle if not for public awareness and resistance which will only come generalized after the regime bears down. Congress is partisan in-favor of Trump by a slim margin, and both parties vote in party lines. The Supreme Court tends to rule in favor of Trump, with most opposition from lower courts, which they overturn or block. Those opposing forces are investigated, like media and important people in the democratic party's chain of command, to scare them down. As a result, Congress has the power to slow, but not break the oncoming regime, and forced removal from office depends on a non-partisan military, of which the Secretary of Defense, who is a loyalist, decides.
 
 Law alone will not end this struggle. Effective resistance works to unravel the conditions that led us here.
@@ -36,6 +34,7 @@ Resistance through independence
 - overcome scarcity and defeat money economy by sharing resources freely via mutual aid
 - use open-source software or at least non-U.S. software and shop local to disempower the dollar
 - donate directly to targeted groups i.e. the flooded farmland in California to reduce bankruptcy land grabs
+- share at a library, online, through friends for both awareness and any independence skills
 
 Resistance through awareness
 - Spread important messages among friends and platforms
@@ -49,7 +48,6 @@ Resistance through civil unrest
 - Build your own trust network!
 - Follow and join protests, strikes, and meetings
 - Buy combat supplies and materials to prepare for domestic warfare
-- Learn and share about operational security, geography, and warfare topics
 - Send false, believable info to anonymous tip websites that target resistance
 - Occupy or dismantle the architecture that empowers the dictatorship
 
