@@ -1,7 +1,7 @@
 ## Authority confrontation
 
 ICE:  
-- Stay in your locked vehicle or house if possible
+- Stay in your locked vehicle or house if possible and do not interact
 - Demand a [judicial warrant](https://github.com/ThinkAndWander/Information/blob/main/judicial%20vs%20administrative%20warrant.jpg). Know your local judge's signature, they will show administrative warrants and lie
   - Don't open doors. View it through a window or tell them to slide it under the door
 - Record everything, if told to stop, say "I am exercising my right to film public officers"
@@ -16,13 +16,13 @@ Police:
 - If inside and they ask to come in, ask for a warrant. Know who issues warrants in your city/county so you can vet it
 
 ## Do not comply
-The regime's plan is Christian Nazism. Targeting trans and migrants encourages civil unrest. They want us attacking each other. Devaluing women has started already and ultimately, their goal is to leave only white men in charge, with women for child-rearing.
+The government plan is for authoritarian ownership of the government, uninterrupted through elections. This control relies on dismantling opposition and invoking fear to resistance, on favor curried through propaganda and blind opposition to the Democratic party. Trans people, immigrants and women's rights are at risk. State violence is condoned publicly. Many institutions were dismantled already, history erased, with goals of leaving only white men in charge.
 
-Until Congress is dismantled, ignore all executive orders at state, company, and individual level. Most are contested in court, or will be soon. We have a fast-fading window to legally stand against EOs. If you can travel, anticipate sites DOGE is trying to access and occupy the space around the building; this worked with the Department of Labor. State your refusal to follow unconstitutional orders. Public schools, libraries and businesses are the most important to stand right now. Their support is visible and encourages greater resistance.
+Do not comply with executive orders at a state, company or individual level immediately. Most are contested in court, with turnarounds of up to 3 weeks before the hearing, often being blocked. Speak up and share. Protest. Tell friends and refuse to follow unconstitutional orders. Governors, city governance, schools, libraries, celebrities and businesses must take a stance. Journalists must keep reporting. This support is visible and encourages greater resistance.
 
-After Congress is dismantled, the regime bears down. Do not live the way they want you to on an interpersonal level, and to all degrees you can, resist within your company.
+After Congress is subverted by super-majority voting, the regime will change the Constitution. Don't live the way they want you to except where you critically must for safety, and to all degrees that you can, resist within your job.
 
-## Mentioned Protests and Boycotts
+## Early Protests and Boycotts
 - Mar 15th: General Strike U.S., which wants 3.5% of workers to strike indefinitely - [on their site](https://generalstrikeus.com/)
 - Mar 4th: March forth against Tyranny, by 50501 movement - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)  
 - Feb 28th: "Economic Blackout", spend nothing on this day, by 50501 Movement/The People's Union - [on reddit](https://www.reddit.com/r/50501/) and [on their site](https://www.fiftyfifty.one/)
@@ -37,13 +37,13 @@ Many protests occurred, largely by unions of targeted policies, the dismantling 
 - The Department of Labor protest succeeded, unlike all others, by physically blocking building access with 100s of people
 
 ## Organizing
-Peaceful protest doesn't enact change, but if you give your Signal username to others it might help.  
-A blanket strike destroys the economy, which helps the regime. Boycott their companies instead.  
-Riots invite regime crackdown, unless you Luigi them all at once.  
+Peaceful protest doesn't enact change, but it drives awareness and participation that combined with orgs can sign for local legislation that can optimistically spread.  
+A blanket or general strike destroys the economy, which helps the regime. Boycott the supporting companies instead.  
+Riots and answering with violent opposition invites regime crackdown.
 
 The best solutions:
-- targeting and boycotting the infrastructure that enables the oppressors
-- securing yourself against economic collapse
+- target and boycott the infrastructure that enables the oppressors
+- secure yourself against economic collapse
 
 Online activist networks are insecure and dangerous, try it only to meet local civilians and only if you have no protesting background. Many that I've seen (generalstrikeus among them) collect personal contact info through insecure third-party sites, even sell merchandise in some cases. This is a lack of basic security, they are not trustworthy under surveillance.
 
@@ -54,8 +54,7 @@ Private organizing:
 - focus on creating the means of production of your supplies, start with food/water
 
 ## Protesting
-I don't think it works, but if you do want to protest, you'll want a guiding purpose and to make connections as your primary motive (since news will not cover it).
-
+If you want to protest, you'll want a guiding purpose and to make connections as your primary motive (since news will not cover it).  
 For peaceful protests, get city permits and agreed news coverage when it works for you.
 
 All protests need:
