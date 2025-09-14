@@ -19,6 +19,7 @@ Other media to use or follow:
 - [Proj2025 Implementation tracker](https://www.project2025.observer/)
 - Reddits r/ [50501](https://www.reddit.com/r/50501/) [fednews](https://www.reddit.com/r/fednews/) [economiccollapse](https://www.reddit.com/r/economiccollapse/)
 - [substack](https://substack.com/discover)
+- [Heather Cox's daily journaling on substack](https://heathercoxrichardson.substack.com/)
 - [AMA Update](https://www.youtube.com/playlist?list=PL7ZHBCvG4qscHA_zJUJoq6lWQLypyZuEe) for outbreaks since CDC was hushed
 
 ## Be Involved
